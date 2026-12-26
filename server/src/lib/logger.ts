@@ -1,0 +1,8 @@
+import pino from "pino";
+import { env } from "../env.ts";
+
+// Never log passwords, tokens, cookies or request bodies: only what is listed here.
+export const logger = pino({
+  level: env.NODE_ENV === "test" ? "silent" : "info",
+  redact: { paths: ["req.headers.cookie", "req.headers.authorization", "*.password", "*.token"], remove: true },
+});

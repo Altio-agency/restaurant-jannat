@@ -1,0 +1,117 @@
+// Espace Jannat admin database. SQLite for development and a single server;
+// for MySQL hosting, change `provider` to "mysql" and use @prisma/adapter-mariadb
+// (see docs/decisions.md).
+
+generator client {
+  provider               = "prisma-client"
+  output                 = "../generated/prisma"
+  moduleFormat           = "esm"
+  importFileExtension    = "ts"
+  generatedFileExtension = "ts"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id                String    @id @default(cuid())
+  email             String    @unique
+  name              String
+  /// argon2id hash, never the password itself.
+  passwordHash      String
+  /// OWNER manages accounts and settings; STAFF edits the menu.
+  role              String    @default("STAFF")
+  /// Base32 TOTP secret; set during two-step setup.
+  totpSecret        String?
+  totpEnabled       Boolean   @default(false)
+  /// Last accepted TOTP time step, so a code cannot be replayed.
+  totpLastStep      Int       @default(0)
+  /// Set for accounts created with a temporary password.
+  mustChangePassword Boolean  @default(true)
+  failedLogins      Int       @default(0)
+  lockedUntil       DateTime?
+  disabled          Boolean   @default(false)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  sessions          Session[]
+  audit             AuditLog[]
+}
+
+model Session {
+  id         String   @id @default(cuid())
+  /// SHA-256 of the cookie token: a database leak does not leak live sessions.
+  tokenHash  String   @unique
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  lastSeenAt DateTime @default(now())
+  expiresAt  DateTime
+  /// Salted hash of the client IP, for the audit trail only.
+  ipHash     String
+  /// "setup" until the temporary password is changed and two-step is on; then "full".
+  scope      String   @default("full")
+
+  @@index([userId])
+}
+
+model Category {
+  /// Stable slug, also the public URL (/menu/<id>): renaming never breaks a printed QR code.
+  id       String    @id
+  name     String
+  tone     String
+  image    String?
+  position Int
+  hidden   Boolean   @default(false)
+  sections Section[]
+}
+
+model Section {
+  id         String   @id
+  categoryId String
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  /// Null when the category has no sub-headings.
+  name       String?
+  position   Int
+  items      Item[]
+
+  @@index([categoryId])
+}
+
+model Item {
+  id         String  @id @default(cuid())
+  sectionId  String
+  section    Section @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  number     String
+  name       String
+  /// Money as integer minor units (centimes) plus currency.
+  priceCents Int
+  currency   String  @default("MAD")
+  /// JSON array of description lines.
+  lines      String  @default("[]")
+  image      String?
+  available  Boolean @default(true)
+  position   Int
+
+  @@index([sectionId])
+}
+
+model Setting {
+  key   String @id
+  value String
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action    String
+  entity    String
+  entityId  String?
+  /// Short, safe summary; never passwords, tokens or request bodies.
+  detail    String   @default("")
+  ipHash    String
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
