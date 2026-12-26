@@ -1,0 +1,11 @@
+.next
+out
+node_modules
+package-lock.json
+data/menu.json
+public
+*.md
+test-results
+playwright-report
+.vscode
+.vercel

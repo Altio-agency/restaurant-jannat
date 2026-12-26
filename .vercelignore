@@ -1,0 +1,27 @@
+# Never uploaded to Vercel: secrets, local data, build output, heavy originals.
+.env
+.env.*
+!.env.example
+server/.env
+server/*.db
+server/*.db-journal
+server/uploads/
+server/e2e-uploads/
+server/test-uploads/
+server/generated/
+server/first-login.txt
+data/menu.json
+assets-src/originals/
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+.claude/
+CLAUDE.md
+AGENTS.md
+.vscode/
+data/admin-users.json
+data/admin-audit.json
+data/settings.json
+data/uploads/

@@ -4,23 +4,64 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run check:content",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-content.ts",
+    "check:release": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-release.ts",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm run check:content && npm run test && npm run test:api",
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "images": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/images.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:all": "npm run check && npm run test:e2e && npm run audit:prod",
+    "api:dev": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --watch server/src/server.ts",
+    "api:start": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON server/src/server.ts",
+    "api:generate": "prisma generate --config server/prisma.config.ts",
+    "api:migrate": "prisma migrate deploy --config server/prisma.config.ts",
+    "api:migrate:dev": "prisma migrate dev --config server/prisma.config.ts",
+    "api:seed": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON server/prisma/seed.ts",
+    "postinstall": "prisma generate --config server/prisma.config.ts",
+    "test:api": "vitest run --config server/vitest.config.mts",
+    "admin:owner": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/admin-owner.ts"
   },
   "dependencies": {
-    "next": "16.3.3",
+    "@prisma/adapter-better-sqlite3": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "@vercel/blob": "2.9.0",
+    "argon2": "0.45.2",
+    "express": "5.3.0",
+    "multer": "2.5.0",
+    "next": "16.5.0",
+    "pino": "10.4.0",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@types/express": "5.0.6",
+    "@types/multer": "2.3.0",
+    "@types/node": "^24.19.4",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/supertest": "7.2.1",
     "eslint": "^9",
-    "eslint-config-next": "16.3.3",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "eslint-config-next": "16.5.0",
+    "prettier": "3.10.2",
+    "prisma": "7.10.1",
+    "sass": "1.108.2",
+    "sharp": "0.35.6",
+    "supertest": "7.3.2",
+    "typescript": "^5",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }

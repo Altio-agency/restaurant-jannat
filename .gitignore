@@ -32,10 +32,45 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
 
+# live menu data — data/menu.seed.json is the committed starting point;
+# this is the server's mutable copy.
+/data/menu.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# assistant instruction files: kept locally, never committed or shipped
+/CLAUDE.md
+/AGENTS.md
+
+# original photos, downloaded by `npm run images` (sources in assets-src/manifest.json)
+/assets-src/originals/
+
+# test output
+/test-results/
+/playwright-report/
+
+# admin API: local database, generated client, uploads, first-login file, env
+/server/generated/
+/server/*.db
+/server/*.db-journal
+/server/uploads/
+/server/first-login.txt
+/server/e2e.db
+/server/e2e-uploads/
+/server/test-uploads/
+
+.vercel
+
+# dashboard JSON store on a computer (data/menu.json is listed above): accounts hold password hashes
+/data/admin-users.json
+/data/admin-audit.json
+/data/settings.json
+/data/uploads/
+/data/*.tmp
