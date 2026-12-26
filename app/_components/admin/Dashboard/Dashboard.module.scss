@@ -1,0 +1,76 @@
+@use "abstracts" as *;
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: space(3);
+  margin-bottom: space(5);
+
+  @include bp(lg) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: space(1);
+  padding: space(5);
+  border: bw(hairline) solid alpha(ink, 12%);
+  border-radius: radius(xl);
+  background: color(paper);
+}
+
+.statValue {
+  font-family: font(display);
+  font-size: rem(40);
+  line-height: 1;
+  color: color(pink-deep);
+}
+
+.statLabel {
+  font-weight: 700;
+}
+
+.columns {
+  display: grid;
+  gap: space(5);
+
+  @include bp(lg) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.checklist,
+.recent {
+  margin: 0 0 space(4);
+  padding: 0;
+  list-style: none;
+}
+
+.check {
+  display: flex;
+  gap: space(3);
+  padding: space(2.5) 0;
+  border-bottom: bw(hairline) solid alpha(ink, 8%);
+  font-weight: 600;
+}
+
+.checkDone {
+  color: color(muted);
+  font-weight: 400;
+}
+
+.checkLink {
+  color: color(pink-deep);
+  text-decoration: underline;
+}
+
+.recentItem {
+  display: flex;
+  flex-direction: column;
+  gap: space(0.5);
+  padding: space(2.5) 0;
+  border-bottom: bw(hairline) solid alpha(ink, 8%);
+}

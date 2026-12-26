@@ -1,0 +1,162 @@
+@use "abstracts" as *;
+
+.shell {
+  min-height: 100vh;
+  background: color(cream);
+
+  @include bp(lg) {
+    display: grid;
+    grid-template-columns: rem(260) 1fr;
+  }
+}
+
+.side {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(3);
+  padding: space(4) space(5);
+  color: color(cream);
+  background: color(plum);
+
+  @include bp(lg) {
+    position: sticky;
+    inset-block-start: 0;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    height: 100vh;
+    padding: space(7) space(5);
+  }
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  font-family: font(display);
+  font-size: rem(22);
+}
+
+.brandAccent {
+  font-style: italic;
+  color: color(sun);
+}
+
+.brandTag {
+  font-family: font(sans);
+  @include eyebrow(11);
+  color: alpha(cream, 72%);
+}
+
+.menuToggle {
+  min-height: space(11);
+  padding: 0 space(4);
+  border: bw(hairline) solid alpha(cream, 30%);
+  border-radius: radius(pill);
+  background: transparent;
+  color: color(cream);
+  font-weight: 700;
+
+  @include bp(lg) {
+    display: none;
+  }
+}
+
+.nav,
+.user {
+  display: none;
+  flex-basis: 100%;
+  flex-direction: column;
+  gap: space(1);
+}
+
+.sideOpen .nav,
+.sideOpen .user {
+  display: flex;
+}
+
+@include bp(lg) {
+  .nav,
+  .user {
+    display: flex;
+  }
+
+  .nav {
+    margin-top: space(8);
+  }
+
+  .user {
+    margin-top: auto;
+  }
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  min-height: space(11);
+  padding: 0 space(4);
+  border-radius: radius(sm);
+  font-weight: 600;
+
+  @include on-hover {
+    background: alpha(cream, 8%);
+  }
+}
+
+.navLinkActive {
+  background: color(pink);
+  color: color(white);
+}
+
+.user {
+  padding-top: space(4);
+  border-top: bw(hairline) solid alpha(cream, 15%);
+}
+
+.userName {
+  font-weight: 700;
+}
+
+.userRole {
+  color: alpha(cream, 72%);
+  font-size: rem(14);
+}
+
+.siteLink,
+.logout {
+  min-height: space(11);
+  margin-top: space(1);
+  padding: 0 space(4);
+  border: bw(hairline) solid alpha(cream, 25%);
+  border-radius: radius(sm);
+  background: transparent;
+  color: color(cream);
+  font-weight: 600;
+  text-align: start;
+  display: flex;
+  align-items: center;
+
+  @include on-hover {
+    background: alpha(cream, 8%);
+  }
+}
+
+.main {
+  min-width: 0;
+  padding: space(6) space(4) space(16);
+
+  @include bp(md) {
+    padding: space(10) space(10) space(20);
+  }
+}
+
+.gate {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: color(muted);
+  background: color(cream);
+}

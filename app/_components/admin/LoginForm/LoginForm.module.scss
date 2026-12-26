@@ -1,0 +1,41 @@
+@use "abstracts" as *;
+
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: space(6) space(4);
+  background: radial-gradient(ellipse 60% 60% at 90% 0%, alpha(pink, 35%), transparent 70%), color(plum);
+}
+
+.card {
+  display: grid;
+  gap: space(4);
+  width: min(100%, #{rem(420)});
+  padding: space(8);
+  border-radius: radius(2xl);
+  background: color(paper);
+  box-shadow: shadow(card);
+}
+
+.brand {
+  margin: 0;
+  font-family: font(display);
+  font-size: rem(22);
+}
+
+.brandAccent {
+  font-style: italic;
+  color: color(pink);
+}
+
+.title {
+  @include display;
+  margin: 0 0 space(2);
+  font-size: rem(36);
+}
+
+.submit {
+  width: 100%;
+  margin-top: space(2);
+}
