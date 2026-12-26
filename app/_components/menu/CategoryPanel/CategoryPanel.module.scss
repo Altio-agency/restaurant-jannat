@@ -1,0 +1,101 @@
+@use "abstracts" as *;
+
+@include keyframes-rise;
+
+@keyframes zoomOut {
+  from {
+    transform: scale(1.12);
+  }
+}
+
+.panel {
+  @include animate(rise dur(slow) ease());
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: fluid(panel-height);
+  overflow: hidden;
+  padding: fluid(panel-pad);
+  border-radius: radius(xl);
+  background: var(--tone);
+  color: color(white);
+
+  &::after {
+    @include cover-layer(behind);
+    background: linear-gradient(200deg, transparent 20%, alpha(ink, 85%));
+  }
+
+  @include bp(md) {
+    border-radius: radius(3xl);
+  }
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  z-index: z(back);
+  object-fit: cover;
+  @include animate(zoomOut loop(zoom) ease-out both);
+}
+
+.position {
+  position: absolute;
+  inset-block-start: space(5);
+  inset-inline-end: space(5.5);
+  padding: space(1.5) space(3.5);
+  border-radius: radius(pill);
+  background: alpha(ink, 35%);
+  @include frosted(space(2), 1);
+  font-size: rem(13);
+  font-weight: 750;
+  letter-spacing: 0.08em;
+}
+
+.title {
+  @include display(display-panel);
+  margin-bottom: space(2);
+}
+
+.meta {
+  margin: 0;
+  font-weight: 650;
+  opacity: 0.92;
+
+  &::before {
+    content: "";
+    display: inline-block;
+    width: space(2.5);
+    height: space(2.5);
+    margin-inline-end: space(2.5);
+    border-radius: radius(round);
+    background: var(--tone);
+    vertical-align: rem(1);
+  }
+}
+
+// Quick links to each rubric of the category.
+.subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2);
+  margin: space(5.5) 0 0;
+}
+
+.subnavLink {
+  padding: space(2.25) space(4);
+  border: bw(hairline) solid alpha(ink, 12%);
+  border-radius: radius(pill);
+  background: color(paper);
+  font-size: rem(14);
+  font-weight: 650;
+
+  @include on-hover {
+    background: color-mix(in srgb, var(--tone) 30%, #{color(paper)});
+    border-color: var(--tone);
+  }
+}

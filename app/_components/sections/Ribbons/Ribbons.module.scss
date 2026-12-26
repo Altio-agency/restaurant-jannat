@@ -1,0 +1,31 @@
+@use "abstracts" as *;
+
+// Two crossing tickers between the hero and the categories.
+.ribbons {
+  position: relative;
+  height: fluid(ribbons-height);
+  overflow: hidden;
+  margin-top: space(-5);
+}
+
+.ribbon {
+  position: absolute;
+  inset-inline: -5%;
+  inset-block-start: 50%;
+  padding: space(4) 0;
+}
+
+.pink {
+  z-index: z(raised);
+  background: color(pink);
+  color: color(white);
+  transform: translateY(-60%) rotate(-3deg);
+  box-shadow: shadow(ribbon);
+}
+
+.citrus {
+  z-index: z(base);
+  background: color(sun);
+  color: color(ink);
+  transform: translateY(-40%) rotate(2.5deg);
+}

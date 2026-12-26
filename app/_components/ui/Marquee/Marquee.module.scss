@@ -1,0 +1,34 @@
+@use "abstracts" as *;
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  @include animate(marquee loop(marquee) linear infinite);
+}
+
+.reverse {
+  @include animate(marquee loop(marquee-slow) linear infinite reverse);
+}
+
+.run {
+  display: flex;
+}
+
+.item {
+  padding: 0 space(5);
+  font-family: font(display);
+  font-size: fluid(marquee);
+  font-style: italic;
+  font-weight: 500;
+}

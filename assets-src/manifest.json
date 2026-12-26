@@ -1,0 +1,519 @@
+{
+  "$comment": "Source of every shipped image. `npm run images` downloads each Unsplash original into assets-src/originals/ (not committed) and writes the WebP sizes to public/images/. Licences: see CREDITS.md.",
+  "photos": [
+    {
+      "name": "juices",
+      "unsplash": "1622597467836-f3285f2131b8",
+      "alt": "Jus de fruits frais pressés"
+    },
+    {
+      "name": "za3za3",
+      "unsplash": "1546173159-315724a31696",
+      "alt": "Jus de mangue glacé"
+    },
+    {
+      "name": "coffee",
+      "unsplash": "1495474472287-4d71bcdd2085",
+      "alt": "Tasses de café"
+    },
+    {
+      "name": "crepes",
+      "unsplash": "1519676867240-f03562e64548",
+      "alt": "Crêpes et pancakes"
+    },
+    {
+      "name": "breakfast",
+      "unsplash": "1533089860892-a7c6f0a88666",
+      "alt": "Petit déjeuner servi"
+    },
+    {
+      "name": "pizza",
+      "unsplash": "1513104890138-7c749659a591",
+      "alt": "Pizza sortie du four"
+    },
+    {
+      "name": "salad",
+      "unsplash": "1512621776951-a57141f2eefd",
+      "alt": "Salade fraîche"
+    },
+    {
+      "name": "dessert",
+      "unsplash": "1571877227200-a0d98ea607e9",
+      "alt": "Part de tiramisu"
+    },
+    {
+      "name": "dining-room",
+      "unsplash": "1517248135467-4c7edcad34c4",
+      "alt": "Une salle chaleureuse en soirée"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "almonds",
+      "unsplash": "1508061253366-f7da158b6d46"
+    },
+    {
+      "name": "apple",
+      "unsplash": "1560806887-1e4cd0b6cbd6"
+    },
+    {
+      "name": "avocado",
+      "unsplash": "1523049673857-eb18f1d7b578"
+    },
+    {
+      "name": "avocado-splash",
+      "unsplash": "1620706857370-e1b9770e8bb1"
+    },
+    {
+      "name": "banana",
+      "unsplash": "1571771894821-ce9b6c11b08e"
+    },
+    {
+      "name": "berry-smoothie",
+      "unsplash": "1553530666-ba11a7da3888"
+    },
+    {
+      "name": "berry-splash",
+      "unsplash": "1600718374662-0483d2b9da44"
+    },
+    {
+      "name": "berry-tarts",
+      "unsplash": "1464305795204-6f5bbfc7fb81"
+    },
+    {
+      "name": "black-coffee",
+      "unsplash": "1514432324607-a09d9b4aefdd"
+    },
+    {
+      "name": "bread",
+      "unsplash": "1509440159596-0249088772ff"
+    },
+    {
+      "name": "bread-basket",
+      "unsplash": "1608198093002-ad4e005484ec"
+    },
+    {
+      "name": "brunch-plate",
+      "unsplash": "1513442542250-854d436a73f2"
+    },
+    {
+      "name": "burger",
+      "unsplash": "1571091718767-18b5b1457add"
+    },
+    {
+      "name": "burger-cheese",
+      "unsplash": "1568901346375-23c9450c58cd"
+    },
+    {
+      "name": "burger-classic",
+      "unsplash": "1610970878459-a0e464d7592b"
+    },
+    {
+      "name": "burger-double",
+      "unsplash": "1553979459-d2229ba7433b"
+    },
+    {
+      "name": "burger-fries",
+      "unsplash": "1594212699903-ec8a3eca50f5"
+    },
+    {
+      "name": "butter",
+      "unsplash": "1589985270826-4b7bb135bc9d"
+    },
+    {
+      "name": "caesar",
+      "unsplash": "1550304943-4f24f54ddde9"
+    },
+    {
+      "name": "caramel",
+      "unsplash": "1551024506-0bccd828d307"
+    },
+    {
+      "name": "carbonara",
+      "unsplash": "1612874742237-6526221588e3"
+    },
+    {
+      "name": "carrot",
+      "unsplash": "1598170845058-32b9d6a5da37"
+    },
+    {
+      "name": "cheese",
+      "unsplash": "1486297678162-eb2a19b0a32d"
+    },
+    {
+      "name": "cherry",
+      "unsplash": "1559181567-c3190ca9959b"
+    },
+    {
+      "name": "chicken",
+      "unsplash": "1598515214211-89d3c73ae83b"
+    },
+    {
+      "name": "choc-tart",
+      "unsplash": "1607920591413-4ec007e70023"
+    },
+    {
+      "name": "chocolate",
+      "unsplash": "1622484212850-eb596d769edc"
+    },
+    {
+      "name": "club",
+      "unsplash": "1567234669003-dce7a7a88821"
+    },
+    {
+      "name": "club-blt",
+      "unsplash": "1619096252214-ef06c45683e3"
+    },
+    {
+      "name": "cocoa",
+      "unsplash": "1517578239113-b03992dcdd25"
+    },
+    {
+      "name": "coffee-cheers",
+      "unsplash": "1495474472287-4d71bcdd2085"
+    },
+    {
+      "name": "coffees",
+      "unsplash": "1509042239860-f550ce710b93"
+    },
+    {
+      "name": "cream-penne",
+      "unsplash": "1555949258-eb67b1ef0ceb"
+    },
+    {
+      "name": "crepes",
+      "unsplash": "1587314168485-3236d6710814"
+    },
+    {
+      "name": "croissant",
+      "unsplash": "1555507036-ab1f4038808a"
+    },
+    {
+      "name": "cutlet",
+      "unsplash": "1585325701956-60dd9c8553bc"
+    },
+    {
+      "name": "dragon",
+      "unsplash": "1527325678964-54921661f888"
+    },
+    {
+      "name": "egg-avocado",
+      "unsplash": "1482049016688-2d3e1b311543"
+    },
+    {
+      "name": "egg-toast",
+      "unsplash": "1525351484163-7529414344d8"
+    },
+    {
+      "name": "espresso",
+      "unsplash": "1510707577719-ae7c14805e3a"
+    },
+    {
+      "name": "fish",
+      "unsplash": "1519708227418-c8fd9a32b7a2"
+    },
+    {
+      "name": "french-toast",
+      "unsplash": "1484723091739-30a097e8f929"
+    },
+    {
+      "name": "fries",
+      "unsplash": "1630384060421-cb20d0e0649d"
+    },
+    {
+      "name": "frittata",
+      "unsplash": "1510693206972-df098062cb71"
+    },
+    {
+      "name": "fruit-bowl",
+      "unsplash": "1490474418585-ba9bad8fd0ea"
+    },
+    {
+      "name": "fruit-cake",
+      "unsplash": "1488477304112-4944851de03d"
+    },
+    {
+      "name": "fruit-salad",
+      "unsplash": "1564093497595-593b96d80180"
+    },
+    {
+      "name": "fruits",
+      "unsplash": "1610832958506-aa56368176cf"
+    },
+    {
+      "name": "full-breakfast",
+      "unsplash": "1533089860892-a7c6f0a88666"
+    },
+    {
+      "name": "grapes",
+      "unsplash": "1537640538966-79f369143f8f"
+    },
+    {
+      "name": "green-juice",
+      "unsplash": "1610970881699-44a5587cabec"
+    },
+    {
+      "name": "grilled-sandwich",
+      "unsplash": "1528736235302-52922df5c122"
+    },
+    {
+      "name": "juice-glass",
+      "unsplash": "1613478223719-2ab802602423"
+    },
+    {
+      "name": "latte",
+      "unsplash": "1572442388796-11668a67e53d"
+    },
+    {
+      "name": "layer-cake",
+      "unsplash": "1571115177098-24ec42ed204d"
+    },
+    {
+      "name": "lemon",
+      "unsplash": "1523677011781-c91d1bbe2f9e"
+    },
+    {
+      "name": "lemon-tart",
+      "unsplash": "1519915028121-7d3463d20b13"
+    },
+    {
+      "name": "loaded-fries",
+      "unsplash": "1573080496219-bb080dd4f877"
+    },
+    {
+      "name": "macarons",
+      "unsplash": "1528975604071-b4dc52a2d18c"
+    },
+    {
+      "name": "mandarin",
+      "unsplash": "1541795795328-f073b763494e"
+    },
+    {
+      "name": "mango-juice",
+      "unsplash": "1546173159-315724a31696"
+    },
+    {
+      "name": "mango-smoothie",
+      "unsplash": "1623065422902-30a2d299bbe4"
+    },
+    {
+      "name": "milk",
+      "unsplash": "1544787219-7f47ccb76574"
+    },
+    {
+      "name": "mixed-salad",
+      "unsplash": "1625944230945-1b7dd3b949ab"
+    },
+    {
+      "name": "nachos",
+      "unsplash": "1586511925558-a4c6376fe65f"
+    },
+    {
+      "name": "oil",
+      "unsplash": "1474979266404-7eaacbcd87c5"
+    },
+    {
+      "name": "orange",
+      "unsplash": "1600271886742-f049cd451bba"
+    },
+    {
+      "name": "orange-passion",
+      "unsplash": "1621506289937-a8e4df240d0b"
+    },
+    {
+      "name": "oreo",
+      "unsplash": "1612203985729-70726954388c"
+    },
+    {
+      "name": "oreo-shake",
+      "unsplash": "1572490122747-3968b75cc699"
+    },
+    {
+      "name": "pancake-berries",
+      "unsplash": "1528207776546-365bb710ee93"
+    },
+    {
+      "name": "pancake-blueberry",
+      "unsplash": "1506084868230-bb9d95c24759"
+    },
+    {
+      "name": "pancake-honey",
+      "unsplash": "1567620905732-2d1ec7ab7445"
+    },
+    {
+      "name": "panini",
+      "unsplash": "1528735602780-2552fd46c7af"
+    },
+    {
+      "name": "peach",
+      "unsplash": "1629828874514-c1e5103f2150"
+    },
+    {
+      "name": "pear",
+      "unsplash": "1514756331096-242fdeb70d4a"
+    },
+    {
+      "name": "penne",
+      "unsplash": "1621996346565-e3dbc646d9a9"
+    },
+    {
+      "name": "pineapple",
+      "unsplash": "1550258987-190a2d41a8ba"
+    },
+    {
+      "name": "pineapples",
+      "unsplash": "1550828520-4cb496926fc9"
+    },
+    {
+      "name": "pink-smoothie",
+      "unsplash": "1589733955941-5eeaf752f6dd"
+    },
+    {
+      "name": "pizza-greens",
+      "unsplash": "1593560708920-61dd98c46a4e"
+    },
+    {
+      "name": "pizza-margherita",
+      "unsplash": "1574071318508-1cdbab80d002"
+    },
+    {
+      "name": "pizza-pan",
+      "unsplash": "1574126154517-d1e0d89ef734"
+    },
+    {
+      "name": "pizza-party",
+      "unsplash": "1604382354936-07c5d9983bd3"
+    },
+    {
+      "name": "pizza-pepperoni",
+      "unsplash": "1628840042765-356cda07504e"
+    },
+    {
+      "name": "pizza-slices",
+      "unsplash": "1565299624946-b28f40a0ae38"
+    },
+    {
+      "name": "pomegranate",
+      "unsplash": "1541344999736-83eca272f6fc"
+    },
+    {
+      "name": "pudding",
+      "unsplash": "1488477181946-6428a0291777"
+    },
+    {
+      "name": "raspberry-smoothie",
+      "unsplash": "1502741224143-90386d7f8c82"
+    },
+    {
+      "name": "seafood-pasta",
+      "unsplash": "1563379926898-05f4575a45d8"
+    },
+    {
+      "name": "seafood-salad",
+      "unsplash": "1505253716362-afaea1d3d1af"
+    },
+    {
+      "name": "shrimp-salad",
+      "unsplash": "1546793665-c74683f339c1"
+    },
+    {
+      "name": "shrimp-stew",
+      "unsplash": "1559847844-5315695dadae"
+    },
+    {
+      "name": "skewers",
+      "unsplash": "1603360946369-dc9bb6258143"
+    },
+    {
+      "name": "skewers-grill",
+      "unsplash": "1599487488170-d11ec9c172f0"
+    },
+    {
+      "name": "smoothies",
+      "unsplash": "1505252585461-04db1eb84625"
+    },
+    {
+      "name": "soda",
+      "unsplash": "1581636625402-29b2a704ef13"
+    },
+    {
+      "name": "spaghetti",
+      "unsplash": "1546549032-9571cd6b27df"
+    },
+    {
+      "name": "steak",
+      "unsplash": "1546964124-0cce460f38ef"
+    },
+    {
+      "name": "strawberry-milk",
+      "unsplash": "1579954115545-a95591f28bfc"
+    },
+    {
+      "name": "tacos",
+      "unsplash": "1565299585323-38d6b0865b47"
+    },
+    {
+      "name": "tacos-beef",
+      "unsplash": "1599974579688-8dbdd335c77f"
+    },
+    {
+      "name": "tacos-plate",
+      "unsplash": "1551504734-5ee1c4a1479b"
+    },
+    {
+      "name": "tagine",
+      "unsplash": "1541518763669-27fef04b14ea"
+    },
+    {
+      "name": "tea",
+      "unsplash": "1576092768241-dec231879fc3"
+    },
+    {
+      "name": "tiramisu",
+      "unsplash": "1571877227200-a0d98ea607e9",
+      "focus": {
+        "x": 0.42,
+        "y": 0.74,
+        "zoom": 1.6
+      }
+    },
+    {
+      "name": "toast",
+      "unsplash": "1584776296944-ab6fb57b0bdd"
+    },
+    {
+      "name": "tomato-soup",
+      "unsplash": "1547592166-23ac45744acd"
+    },
+    {
+      "name": "tostadas",
+      "unsplash": "1625938145744-e380515399bf"
+    },
+    {
+      "name": "water",
+      "unsplash": "1548839140-29a749e1cf4d"
+    },
+    {
+      "name": "watermelon",
+      "unsplash": "1587049352846-4a222e784d38"
+    },
+    {
+      "name": "white-shake",
+      "unsplash": "1568901839119-631418a3910d"
+    },
+    {
+      "name": "wrap",
+      "unsplash": "1626700051175-6818013e1d4f"
+    },
+    {
+      "name": "wraps",
+      "unsplash": "1529006557810-274b9b2fc783"
+    }
+  ],
+  "brand": [
+    {
+      "name": "logo",
+      "file": "assets-src/brand/logo.png"
+    }
+  ]
+}

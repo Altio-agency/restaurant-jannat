@@ -1,0 +1,72 @@
+@use "sass:map";
+@use "sass:math";
+@use "tokens" as *;
+
+// Token names are compared as text: `plum` or `white` would otherwise be read as CSS colours.
+@function -require($map, $name, $kind) {
+  $key: "" + $name;
+  @if not map.has-key($map, $key) {
+    @error "Unknown #{$kind} token `#{$key}`.";
+  }
+  @return map.get($map, $key);
+}
+
+/// A colour token, as a CSS variable (so a future theme can override it).
+@function color($name) {
+  $_: -require($colors, $name, "color");
+  @return var(--color-#{"" + $name});
+}
+
+/// A colour token at a given opacity, e.g. alpha(ink, 12%).
+@function alpha($name, $amount) {
+  @return color-mix(in srgb, color($name) $amount, transparent);
+}
+
+/// Spacing on a 4px grid: space(4) = 16px. Half steps allowed (space(3.5) = 14px).
+@function space($steps) {
+  @return math.div($steps * 4, 16) * 1rem;
+}
+
+/// Pixels to rem, for sizes that are not spacing (icons, type, fixed boxes).
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+
+@function radius($name) {
+  $_: -require($radii, $name, "radius");
+  @return var(--radius-#{"" + $name});
+}
+
+@function shadow($name) {
+  @return var(--shadow-#{"" + $name});
+}
+
+@function z($name) {
+  @return -require($z-layers, $name, "z-index");
+}
+
+@function dur($name) {
+  @return -require($durations, $name, "duration");
+}
+
+@function loop($name) {
+  @return -require($loops, $name, "loop");
+}
+
+/// Border width: bw(hairline) = 1px, bw(thin) = 1.5px, bw(thick) = 2px, bw(ring) = 3px.
+@function bw($name) {
+  @return -require($borders, $name, "border");
+}
+
+@function ease($name: out) {
+  @return -require($easings, $name, "easing");
+}
+
+@function font($name) {
+  $_: -require($font-stacks, $name, "font");
+  @return var(--font-#{"" + $name}-stack);
+}
+
+@function fluid($name) {
+  @return -require($fluid, $name, "fluid size");
+}

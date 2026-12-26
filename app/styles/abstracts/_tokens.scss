@@ -1,0 +1,176 @@
+// Design tokens: the only place raw values live.
+// Each map is written to CSS custom properties in base/_root.scss, and read
+// in modules through the helpers in _functions.scss (color(), space(), …).
+
+$colors: (
+  "ink": #1e0a16,
+  "plum": #2d0b20,
+  "plum-2": #44122f,
+  "pink": #d81b6e,
+  "pink-deep": #c2135f,
+  "pink-soft": #ffd9e8,
+  "citrus": #ff8a1f,
+  "sun": #ffc94a,
+  "leaf": #23a26a,
+  "paper": #fffcf8,
+  "cream": #fff6ec,
+  "cream-2": #fbeadb,
+  "muted": #6f5a65,
+  "white": #ffffff,
+  "black": #000000,
+  "live": #2fd27a,
+  "whatsapp": #25d366,
+  "whatsapp-strong": #0f7f3d,
+  "whatsapp-deep": #0b6a33,
+  "whatsapp-shadow": #128c44,
+  // Category tones (data/menu.json `tone`).
+  "tone-sky": #5bb8e8,
+  "tone-peach": #ff9f6e,
+  "tone-olive": #b0a63a,
+  "tone-mint": #3dbe95,
+  "tone-sage": #8daa6b,
+  "tone-blush": #f06aa4,
+  "tone-lilac": #a483e0,
+  "tone-straw": #f2be3a,
+);
+
+$tones: ("sky", "peach", "olive", "mint", "sage", "blush", "lilac", "straw");
+
+$radii: (
+  "xs": 8px,
+  "sm": 12px,
+  "md": 14px,
+  "lg": 18px,
+  "xl": 22px,
+  "2xl": 28px,
+  "3xl": 32px,
+  "pill": 999px,
+  "round": 50%,
+);
+
+// Layers, lowest to highest. Negative layers sit behind a card's own content.
+$z-layers: (
+  "back": -2,
+  "behind": -1,
+  "base": 1,
+  "raised": 2,
+  "overlay": 3,
+  "sticky": 40,
+  "float": 50,
+  "nav": 60,
+  "skip": 100,
+);
+
+$durations: (
+  "stagger": 35ms,
+  "fast": 0.2s,
+  "quick": 0.25s,
+  "base": 0.3s,
+  "smooth": 0.35s,
+  "calm": 0.45s,
+  "medium": 0.5s,
+  "slow": 0.6s,
+  "drift": 0.7s,
+  "slower": 0.9s,
+  "long": 1s,
+  "slowest": 1.1s,
+);
+
+// Length of looping decorations (spinning stars, ribbons, pulses).
+$loops: (
+  "pulse": 2s,
+  "pulse-slow": 2.6s,
+  "float": 7s,
+  "zoom": 12s,
+  "badge": 22s,
+  "star-fast": 24s,
+  "star": 36s,
+  "star-slow": 40s,
+  "marquee": 42s,
+  "marquee-slow": 50s,
+  "wordmark": 30s,
+  "big-star": 70s,
+  "huge-star": 80s,
+);
+
+$borders: (
+  "hairline": 1px,
+  "thin": 1.5px,
+  "thick": 2px,
+  "ring": 3px,
+);
+
+$easings: (
+  "out": cubic-bezier(0.2, 0.7, 0.1, 1),
+);
+
+$breakpoints: (
+  sm: 640px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1280px,
+);
+
+$font-stacks: (
+  "display": (
+    var(--font-display),
+    "Georgia",
+    serif,
+  ),
+  "sans": (
+    var(--font-sans),
+    "Segoe UI",
+    system-ui,
+    sans-serif,
+  ),
+  "mono": (
+    ui-monospace,
+    "Cascadia Mono",
+    Consolas,
+    monospace,
+  ),
+);
+
+// Fluid sizes: one name per use, so modules never write a clamp() by hand.
+$fluid: (
+  // Type
+  "display-hero-phone": clamp(3rem, 15vw, 4.2rem),
+  "display-hero": clamp(3.6rem, 9vw, 8.4rem),
+  "display-menu": clamp(4.2rem, 13vw, 10rem),
+  "display-panel": clamp(2.6rem, 7vw, 5.6rem),
+  "display-wordmark": clamp(6rem, 25vw, 22rem),
+  "title": clamp(2.6rem, 6vw, 5.2rem),
+  "title-results": clamp(1.9rem, 3.6vw, 2.6rem),
+  "title-group": clamp(1.7rem, 3vw, 2.3rem),
+  "title-sheet": clamp(1.8rem, 6vw, 2.3rem),
+  "title-card": clamp(1.5rem, 2.2vw, 1.9rem),
+  "title-card-hero": clamp(2.2rem, 4.4vw, 3.6rem),
+  "title-pager": clamp(1.3rem, 2.4vw, 1.8rem),
+  "title-nav-mobile": clamp(2.2rem, 10vw, 3.2rem),
+  "title-story-word": clamp(2.4rem, 5vw, 3.4rem),
+  "stat": clamp(2rem, 3.6vw, 3rem),
+  "time": clamp(2.6rem, 4vw, 3.6rem),
+  "marquee": clamp(1.4rem, 2.6vw, 2.1rem),
+  "lede": clamp(1.05rem, 1.4vw, 1.2rem),
+  // Space
+  "section-y": clamp(84px, 11vw, 150px),
+  "hero-top": clamp(130px, 16vw, 170px),
+  "hero-bottom": clamp(70px, 8vw, 110px),
+  "menu-hero-top": clamp(130px, 15vw, 170px),
+  "menu-hero-bottom": clamp(80px, 9vw, 110px),
+  "footer-cta-top": clamp(80px, 10vw, 130px),
+  "footer-cta-bottom": clamp(60px, 7vw, 90px),
+  "head-gap": clamp(40px, 6vw, 64px),
+  "grid-gap": clamp(40px, 6vw, 80px),
+  "story-gap": clamp(48px, 8vw, 110px),
+  "reserve-gap": clamp(40px, 7vw, 96px),
+  "visit-gap": clamp(40px, 6vw, 72px),
+  "stats-gap": clamp(24px, 4vw, 52px),
+  "card-pad": clamp(24px, 4vw, 36px),
+  "panel-pad": clamp(24px, 4vw, 40px),
+  "group-top": clamp(40px, 5vw, 56px),
+  "panel-height": clamp(240px, 32vw, 340px),
+  "ribbons-height": clamp(130px, 16vw, 190px),
+);
+
+$container-max: 1240px;

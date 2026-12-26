@@ -1,0 +1,62 @@
+@use "abstracts" as *;
+
+.hero {
+  padding: fluid(menu-hero-top) 0 space(14);
+  color: color(cream);
+  background: radial-gradient(ellipse 50% 70% at 90% 10%, alpha(pink, 35%), transparent 70%), color(plum);
+}
+
+.title {
+  @include display(title);
+  margin-bottom: space(4);
+}
+
+.updated {
+  margin: 0;
+  color: alpha(cream, 72%);
+  font-size: rem(14);
+}
+
+.body {
+  max-width: rem(760);
+  padding-block: space(12) space(24);
+}
+
+.notice {
+  margin-bottom: space(10);
+  padding: space(4) space(5);
+  border-inline-start: bw(ring) solid color(sun);
+  border-radius: radius(sm);
+  background: alpha(sun, 18%);
+  font-size: rem(15);
+}
+
+// Long-form text: element selectors are allowed inside rich text.
+.prose {
+  h2 {
+    margin: space(10) 0 space(3);
+    font-family: font(display);
+    font-size: rem(28);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  p,
+  li {
+    color: color(ink);
+  }
+
+  ul {
+    padding-inline-start: space(5);
+  }
+
+  li + li {
+    margin-top: space(1.5);
+  }
+
+  a {
+    color: color(pink-deep);
+    text-decoration: underline;
+  }
+}

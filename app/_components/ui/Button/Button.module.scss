@@ -1,0 +1,90 @@
+@use "abstracts" as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: space(2.5);
+  min-height: space(13);
+  padding: 0 space(6.5);
+  border: bw(thin) solid transparent;
+  border-radius: radius(pill);
+  font-size: rem(15);
+  font-weight: 650;
+  white-space: nowrap;
+  @include transition(transform dur(base) ease());
+
+  > [aria-hidden="true"] {
+    @include transition(transform dur(base) ease());
+  }
+
+  @include on-hover {
+    transform: translateY(space(-0.5));
+
+    > [aria-hidden="true"] {
+      transform: translateX(space(1));
+    }
+  }
+}
+
+// Variants
+.primary {
+  background: color(pink);
+  color: color(white);
+  box-shadow: shadow(pink);
+
+  @include on-hover {
+    background: color(pink-deep);
+    box-shadow: shadow(pink-hover);
+  }
+}
+
+.ghost {
+  border-color: currentColor;
+  background: transparent;
+
+  @include on-hover {
+    background: color(ink);
+    border-color: color(ink);
+    color: color(cream);
+  }
+}
+
+.ghostLight {
+  color: color(cream);
+  border-color: alpha(cream, 40%);
+  background: transparent;
+
+  @include on-hover {
+    background: color(cream);
+    border-color: color(cream);
+    color: color(ink);
+  }
+}
+
+.whatsapp {
+  background: color(whatsapp-strong);
+  color: color(white);
+  box-shadow: shadow(whatsapp);
+
+  @include on-hover {
+    background: color(whatsapp-deep);
+  }
+}
+
+// Sizes
+.sm {
+  min-height: space(11);
+  padding: 0 space(5);
+  font-size: rem(14);
+}
+
+.lg {
+  min-height: space(15);
+  padding: 0 space(7.5);
+  font-size: rem(16);
+}
+
+.block {
+  width: 100%;
+}

@@ -1,0 +1,151 @@
+@use "abstracts" as *;
+
+@include keyframes-spin;
+
+.footer {
+  overflow: hidden;
+  color: color(cream);
+  background: color(ink);
+}
+
+.cta {
+  padding: fluid(footer-cta-top) 0 fluid(footer-cta-bottom);
+  text-align: center;
+}
+
+.ctaTitle {
+  max-width: 15ch;
+  margin-inline: auto;
+  margin-bottom: space(8.5);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: space(3);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: space(7);
+  padding: space(14) 0;
+  border-top: bw(hairline) solid alpha(cream, 12%);
+
+  @include bp(sm) {
+    grid-template-columns: 1fr 1fr;
+    gap: space(10);
+  }
+
+  @include bp(lg) {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  }
+}
+
+.brand {
+  @include bp(sm) {
+    grid-column: 1 / -1;
+  }
+
+  @include bp(lg) {
+    grid-column: auto;
+  }
+}
+
+.brandLogo {
+  width: space(18);
+  height: space(18);
+  margin-bottom: space(4);
+  border-radius: radius(round);
+}
+
+.colTitle {
+  margin-bottom: space(3.5);
+  color: alpha(cream, 72%);
+  @include eyebrow(12);
+  letter-spacing: 0.16em;
+}
+
+.item {
+  display: block;
+  margin: 0 0 space(2);
+  color: color(cream);
+  opacity: 0.88;
+}
+
+.itemLink {
+  @include on-hover {
+    color: color(pink);
+    opacity: 1;
+  }
+}
+
+.brandText {
+  max-width: rem(352);
+  margin: 0;
+  color: alpha(cream, 72%);
+}
+
+.hours {
+  display: flex;
+  align-items: center;
+  gap: space(2.5);
+  font-weight: 700;
+}
+
+.socials {
+  display: flex;
+  gap: space(4);
+  margin-top: space(3.5);
+}
+
+.wordmark {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin: space(2.5) 0 -0.12em;
+  @include display(display-wordmark);
+  font-style: italic;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  background: linear-gradient(90deg, color(pink), color(citrus) 60%, color(sun));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  user-select: none;
+}
+
+.wordmarkStar {
+  width: 0.22em;
+  margin-top: 0.14em;
+  color: color(sun);
+  @include animate(spin loop(wordmark) linear infinite);
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(5);
+}
+
+.legalLink {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+
+  @include on-hover {
+    color: color(pink);
+  }
+}
+
+.bottom {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: space(2.5);
+  padding: space(6) 0 space(8);
+  border-top: bw(hairline) solid alpha(cream, 12%);
+  color: alpha(cream, 72%);
+  font-size: rem(14);
+}

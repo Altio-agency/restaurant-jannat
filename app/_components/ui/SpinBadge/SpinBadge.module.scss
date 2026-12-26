@@ -1,0 +1,38 @@
+@use "abstracts" as *;
+
+@include keyframes-spin;
+
+.badge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: rem(112);
+  aspect-ratio: 1;
+  border-radius: radius(round);
+  background: color(sun);
+  box-shadow: shadow(md);
+
+  @include bp(sm) {
+    width: rem(150);
+  }
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  @include animate(spin loop(badge) linear infinite);
+}
+
+.text {
+  fill: color(ink);
+  font-family: font(sans);
+  font-size: rem(15);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.logo {
+  width: 58%;
+  height: auto;
+  border-radius: radius(round);
+}

@@ -1,0 +1,36 @@
+@use "abstracts" as *;
+
+.head {
+  max-width: rem(760);
+  margin-bottom: fluid(head-gap);
+}
+
+.intro {
+  max-width: rem(544);
+  color: color(muted);
+  font-size: rem(17.6);
+}
+
+.light .intro {
+  color: alpha(cream, 72%);
+}
+
+// Title on the left, a link on the right (stacked on phones).
+.row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(6);
+  max-width: none;
+
+  @include bp(md) {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+// Beats the shared title margin (same specificity otherwise).
+.row .rowTitle {
+  margin-bottom: 0;
+}

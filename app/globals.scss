@@ -1,0 +1,7 @@
+// Global layer: tokens as CSS variables, reset, layout helpers, tones, reveal.
+// Everything else lives in the component's own *.module.scss.
+@use "base/root";
+@use "base/reset";
+@use "base/layout";
+@use "base/tones";
+@use "base/reveal";

@@ -1,0 +1,115 @@
+@use "abstracts" as *;
+
+@include keyframes-spin;
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: fluid(story-gap);
+
+  @include bp(lg) {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+}
+
+.art {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: rem(380);
+
+  @include bp(lg) {
+    justify-self: stretch;
+    max-width: rem(480);
+  }
+}
+
+.frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border-radius: radius(pill) radius(pill) radius(3xl) radius(3xl);
+  background: color(cream-2);
+  box-shadow:
+    0 0 0 space(2.5) color(paper),
+    shadow(lg);
+}
+
+.frameImage {
+  object-fit: cover;
+}
+
+.star {
+  position: absolute;
+  inset-block-start: space(-8.5);
+  inset-inline-end: space(-2.5);
+  width: rem(84);
+  color: color(sun);
+  @include animate(spin loop(star) linear infinite);
+
+  @include bp(lg) {
+    inset-inline-end: space(-8.5);
+    width: rem(120);
+  }
+}
+
+// "Jannat" in Arabic, on a tilted pink pill.
+.word {
+  position: absolute;
+  inset-inline-start: space(-1.5);
+  inset-block-end: space(10);
+  margin: 0;
+  padding: space(1) space(6.5) space(2.5);
+  border-radius: radius(pill);
+  background: color(pink);
+  color: color(white);
+  font-size: fluid(title-story-word);
+  font-weight: 700;
+  line-height: 1.3;
+  box-shadow: shadow(md);
+  transform: rotate(-6deg);
+
+  @include bp(lg) {
+    inset-inline-start: space(-4.5);
+  }
+}
+
+.lede {
+  margin-bottom: space(7.5);
+  color: color(muted);
+  font-size: rem(18.4);
+}
+
+.promises {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.promise {
+  display: grid;
+  grid-template-columns: space(14) 1fr;
+  gap: space(2.5);
+  padding: space(5.5) 0;
+  border-top: bw(hairline) solid alpha(ink, 12%);
+}
+
+.promiseIndex {
+  font-family: font(display);
+  font-size: rem(25.6);
+  font-style: italic;
+  color: color(pink);
+  line-height: 1.1;
+}
+
+.promiseTitle {
+  margin-bottom: space(1);
+  font-size: rem(18.4);
+  font-weight: 700;
+}
+
+.promiseText {
+  margin: 0;
+  color: color(muted);
+}

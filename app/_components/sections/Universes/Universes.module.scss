@@ -1,0 +1,166 @@
+@use "abstracts" as *;
+
+// One photo card per menu category; the first is large, the last is wide.
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: rem(190);
+  gap: space(3);
+
+  @include bp(sm) {
+    grid-auto-rows: rem(230);
+    gap: space(4);
+  }
+
+  @include bp(lg) {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: rem(250);
+  }
+}
+
+.card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: space(4);
+  border-radius: radius(xl);
+  background: var(--tone);
+  color: color(white);
+
+  // Dark fade at the bottom, so the text is readable on any photo.
+  &::after {
+    @include cover-layer(behind);
+    background: linear-gradient(180deg, transparent 30%, alpha(ink, 82%));
+  }
+
+  // Tone wash on hover.
+  &::before {
+    @include cover-layer(behind);
+    background: var(--tone);
+    mix-blend-mode: multiply;
+    opacity: 0;
+    @include transition(opacity dur(medium));
+  }
+
+  @include on-hover {
+    &::before {
+      opacity: 0.35;
+    }
+
+    .image {
+      transform: scale(1.08);
+    }
+
+    .arrow {
+      transform: rotate(45deg);
+      background: color(sun);
+    }
+  }
+
+  @include bp(sm) {
+    padding: space(5.5);
+    border-radius: radius(2xl);
+  }
+
+  &:first-child {
+    grid-column: span 2;
+
+    @include bp(sm) {
+      grid-row: span 2;
+    }
+  }
+
+  &:nth-child(8) {
+    grid-column: span 2;
+  }
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  z-index: z(back);
+  object-fit: cover;
+  @include transition(transform dur(long) ease());
+
+  // The wide last card crops portrait photos hard; favour the lower half, where the plate usually is.
+  .card:nth-child(8) & {
+    object-position: center 78%;
+  }
+}
+
+.index {
+  position: absolute;
+  inset-block-start: space(3);
+  inset-inline-start: space(3);
+  padding: space(1.25) space(2.75);
+  border-radius: radius(pill);
+  background: var(--tone);
+  color: color(ink);
+  font-size: rem(12);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+
+  @include bp(sm) {
+    inset-block-start: space(4.5);
+    inset-inline-start: space(4.5);
+  }
+}
+
+.arrow {
+  position: absolute;
+  inset-block-start: space(2.5);
+  inset-inline-end: space(2.5);
+  display: grid;
+  place-items: center;
+  width: space(9);
+  height: space(9);
+  border-radius: radius(round);
+  background: color(paper);
+  color: color(ink);
+  font-size: rem(15);
+  font-weight: 700;
+  @include transition(transform dur(calm) ease());
+
+  @include bp(sm) {
+    inset-block-start: space(4);
+    inset-inline-end: space(4);
+    width: space(11);
+    height: space(11);
+    font-size: rem(18);
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: space(1);
+}
+
+.name {
+  font-family: font(display);
+  font-size: rem(20.8);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+
+  @include bp(sm) {
+    font-size: fluid(title-card);
+
+    .card:first-child & {
+      font-size: fluid(title-card-hero);
+    }
+  }
+}
+
+.meta {
+  font-size: rem(12);
+  font-weight: 600;
+  opacity: 0.88;
+
+  @include bp(sm) {
+    font-size: rem(14);
+  }
+}

@@ -1,0 +1,114 @@
+@use "abstracts" as *;
+
+// Small shared pieces used by many components.
+
+@include keyframes-pulse;
+
+// Section label with a short line before it.
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: space(2.5);
+  margin-bottom: space(4.5);
+  color: color(pink-deep);
+  @include eyebrow(12);
+  letter-spacing: 0.18em;
+
+  &::before {
+    content: "";
+    width: space(5.5);
+    height: bw(thick);
+    border-radius: radius(xs);
+    background: currentColor;
+  }
+}
+
+.kickerLight {
+  color: color(sun);
+}
+
+// Line on both sides (centred headings).
+.kickerCentered::after {
+  content: "";
+  width: space(5.5);
+  height: bw(thick);
+  border-radius: radius(xs);
+  background: currentColor;
+}
+
+// Smaller label inside cards.
+.kickerSmall {
+  margin-bottom: space(1);
+  font-size: rem(11);
+
+  &::before {
+    width: space(3.5);
+  }
+}
+
+// Section title (h2 size).
+.title {
+  @include display(title);
+  margin-bottom: space(5.5);
+}
+
+// The italic, coloured word inside a heading.
+.accent {
+  font-style: italic;
+  font-weight: 400;
+  color: color(pink);
+}
+
+.accentSun {
+  color: color(sun);
+}
+
+// Text link with an underline and an arrow that slides on hover.
+.linkArrow {
+  display: inline-flex;
+  align-items: center;
+  gap: space(2);
+  padding-bottom: space(1);
+  border-bottom: bw(thin) solid currentColor;
+  font-weight: 650;
+
+  > [aria-hidden="true"] {
+    @include transition(transform dur(base) ease());
+  }
+
+  @include on-hover {
+    color: color(pink);
+
+    > [aria-hidden="true"] {
+      transform: translateX(space(1.5));
+    }
+  }
+}
+
+.linkArrowLight {
+  color: color(cream);
+
+  @include on-hover {
+    color: color(sun);
+  }
+}
+
+// Green "open" dot with a soft pulse.
+.liveDot {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: rem(9);
+  height: rem(9);
+  border-radius: radius(round);
+  background: color(live);
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: radius(round);
+    background: inherit;
+    @include animate(pulse loop(pulse) ease-out infinite);
+  }
+}

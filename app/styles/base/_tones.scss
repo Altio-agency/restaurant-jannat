@@ -1,0 +1,8 @@
+@use "abstracts" as *;
+
+// `data-tone="sky"` on any element sets --tone for it and its children.
+@each $tone in $tones {
+  [data-tone="#{$tone}"] {
+    --tone: #{color(tone-#{$tone})};
+  }
+}

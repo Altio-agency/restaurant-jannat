@@ -1,0 +1,260 @@
+@use "abstracts" as *;
+
+// Search field overlapping the bottom of the dark hero.
+.search {
+  position: relative;
+  z-index: z(overlay);
+  display: flex;
+  align-items: center;
+  gap: space(3);
+  height: space(14.5);
+  margin-top: space(-7.25);
+  padding: 0 space(2.5) 0 space(4.5);
+  border: bw(hairline) solid alpha(ink, 12%);
+  border-radius: radius(pill);
+  background: color(paper);
+  color: color(muted);
+  box-shadow: shadow(lg);
+
+  &:focus-within {
+    border-color: color(pink);
+    box-shadow:
+      0 0 0 space(1.25) alpha(pink, 14%),
+      shadow(lg);
+  }
+
+  @include bp(md) {
+    height: space(16.5);
+    margin-top: space(-8.25);
+    padding-inline-start: space(5.5);
+  }
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: color(ink);
+  font-size: rem(16);
+  outline: none;
+
+  &::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  @include bp(md) {
+    font-size: rem(17);
+  }
+}
+
+.searchClear {
+  flex: none;
+  height: space(11);
+  padding: 0 space(4.5);
+  border: 0;
+  border-radius: radius(pill);
+  background: color(cream-2);
+  font-size: rem(14);
+  font-weight: 700;
+}
+
+// Sticky tab bar; slides up when the header hides (see --bar-top).
+.bar {
+  position: sticky;
+  z-index: z(sticky);
+  inset-block-start: var(--bar-top);
+  margin-top: space(5.5);
+  padding: space(2.5) 0;
+
+  &::before {
+    @include cover-layer(behind);
+    background: alpha(cream, 86%);
+    border-bottom: bw(hairline) solid alpha(ink, 12%);
+    @include frosted(space(3.5), 1.3);
+  }
+}
+
+.tabs {
+  display: flex;
+  gap: space(2);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: space(0.5);
+  margin: space(-0.5);
+  @include hide-scrollbar;
+}
+
+.tab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: space(2.5);
+  height: space(11.5);
+  padding: 0 space(3.5) 0 space(1.5);
+  border: bw(thin) solid alpha(ink, 12%);
+  border-radius: radius(pill);
+  background: color(paper);
+  font-size: rem(14);
+  font-weight: 650;
+  white-space: nowrap;
+  scroll-snap-align: center;
+  @include transition(transform dur(quick) ease());
+
+  @include on-hover {
+    border-color: var(--tone);
+    transform: translateY(space(-0.25));
+  }
+
+  &[aria-selected="true"] {
+    border-color: color(ink);
+    background: color(ink);
+    color: color(cream);
+  }
+
+  @include bp(md) {
+    height: space(13);
+    font-size: rem(15);
+  }
+}
+
+.tabImage {
+  width: space(8.5);
+  height: space(8.5);
+  border-radius: radius(round);
+  background: var(--tone);
+  object-fit: cover;
+  box-shadow: 0 0 0 bw(thick) color(paper);
+
+  .tab[aria-selected="true"] & {
+    box-shadow: 0 0 0 bw(thick) var(--tone);
+  }
+
+  @include bp(md) {
+    width: space(10);
+    height: space(10);
+  }
+}
+
+.tabCount {
+  min-width: space(6.5);
+  padding: space(0.5) space(2);
+  border-radius: radius(pill);
+  background: color(cream-2);
+  font-size: rem(12);
+  font-weight: 800;
+  text-align: center;
+
+  .tab[aria-selected="true"] & {
+    background: var(--tone);
+    color: color(ink);
+  }
+}
+
+.body {
+  padding: space(9) 0 space(27.5);
+}
+
+// Previous / next category.
+.pager {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: space(4);
+  margin-top: space(18);
+
+  @include bp(md) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pagerButton {
+  display: flex;
+  flex-direction: column;
+  gap: space(1);
+  padding: space(5.5) space(6.5);
+  border: bw(thin) solid alpha(ink, 12%);
+  border-radius: radius(xl);
+  background: color(paper);
+  font-family: font(display);
+  font-size: fluid(title-pager);
+  text-align: start;
+  letter-spacing: -0.02em;
+  @include transition(transform dur(base) ease());
+
+  @include on-hover {
+    border-color: color(ink);
+    transform: translateY(space(-0.75));
+    box-shadow: shadow(md);
+  }
+}
+
+.pagerNext {
+  align-items: flex-end;
+  text-align: end;
+
+  @include bp(md) {
+    grid-column: 2;
+  }
+}
+
+.pagerLabel {
+  font-family: font(sans);
+  @include eyebrow(12);
+  color: color(pink-deep);
+}
+
+.resultsCount {
+  margin-bottom: space(2);
+  font-size: rem(17);
+}
+
+.resultsStrong {
+  color: color(pink-deep);
+}
+
+.resultsCategory {
+  margin-top: space(9);
+}
+
+.resultsHead {
+  display: inline-flex;
+  align-items: center;
+  gap: space(3);
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: font(display);
+  font-size: fluid(title-results);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+
+  > [aria-hidden="true"] {
+    color: var(--tone);
+    @include transition(transform dur(base) ease());
+  }
+
+  @include on-hover {
+    > [aria-hidden="true"] {
+      transform: translateX(space(1.5));
+    }
+  }
+}
+
+.resultsReset {
+  margin-top: space(5);
+}
+
+.footnote {
+  max-width: rem(576);
+  margin: space(16) auto 0;
+  color: color(muted);
+  font-size: rem(14);
+  text-align: center;
+}
+
+.empty {
+  padding: space(22.5) 0;
+  text-align: center;
+  color: color(muted);
+}

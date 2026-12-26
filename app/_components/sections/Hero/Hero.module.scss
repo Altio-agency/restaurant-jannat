@@ -1,0 +1,259 @@
+@use "abstracts" as *;
+
+@include keyframes-spin;
+
+@keyframes float {
+  50% {
+    transform: translateY(space(-3)) rotate(4deg);
+  }
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding: fluid(hero-top) 0 fluid(hero-bottom);
+  background:
+    radial-gradient(ellipse 55% 60% at 88% 18%, alpha(pink, 20%), transparent 70%),
+    radial-gradient(ellipse 45% 50% at 0% 100%, alpha(citrus, 16%), transparent 70%), color(cream);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: fluid(grid-gap);
+
+  @include bp(lg) {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: space(2.5);
+  margin-bottom: space(7);
+  padding: space(2.25) space(4) space(2.25) space(3.5);
+  border: bw(hairline) solid alpha(ink, 12%);
+  border-radius: radius(pill);
+  background: color(paper);
+  font-size: rem(14);
+  font-weight: 650;
+  box-shadow: shadow(sm);
+}
+
+.title {
+  @include display(display-hero-phone);
+  margin-bottom: space(7);
+
+  @include bp(sm) {
+    font-size: fluid(display-hero);
+  }
+}
+
+// The underlined italic word.
+.underlined {
+  position: relative;
+  white-space: nowrap;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 2% 4%;
+    inset-block-end: 0.02em;
+    z-index: z(behind);
+    height: 0.12em;
+    border-radius: radius(pill);
+    background: color(sun);
+    transform: rotate(-2deg);
+  }
+}
+
+.lede {
+  max-width: rem(528);
+  margin-bottom: space(8.5);
+  color: color(muted);
+  font-size: fluid(lede);
+}
+
+.ledeStrong {
+  color: color(ink);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(3);
+  margin-bottom: space(11.5);
+}
+
+.action {
+  flex: 1 1 100%;
+
+  @include bp(sm) {
+    flex: 0 1 auto;
+  }
+}
+
+.stats {
+  display: flex;
+  gap: fluid(stats-gap);
+  margin: 0;
+  padding-top: space(6.5);
+  border-top: bw(hairline) solid alpha(ink, 12%);
+}
+
+.statLabel {
+  color: color(muted);
+  @include eyebrow(12);
+}
+
+.statValue {
+  margin: space(1) 0 0;
+  font-family: font(display);
+  font-size: fluid(stat);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.statUnit {
+  margin-inline-start: space(0.75);
+  font-family: font(sans);
+  font-size: 0.38em;
+  font-weight: 700;
+  color: color(pink);
+}
+
+// Arch-framed photos on the right.
+.art {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: rem(520);
+  margin-top: space(2.5);
+  aspect-ratio: 1 / 1.08;
+
+  @include bp(lg) {
+    justify-self: end;
+    max-width: rem(600);
+    margin-top: 0;
+  }
+}
+
+.arch {
+  position: absolute;
+  overflow: hidden;
+  background: color(cream-2);
+}
+
+.archImage {
+  object-fit: cover;
+}
+
+.archMain {
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  width: 72%;
+  height: 90%;
+  border-radius: radius(pill) radius(pill) radius(3xl) radius(3xl);
+  box-shadow:
+    0 0 0 space(2.5) color(paper),
+    shadow(lg);
+}
+
+.archSide {
+  inset-inline-start: 2%;
+  inset-block-end: 2%;
+  width: 42%;
+  aspect-ratio: 4 / 5;
+  border-radius: radius(pill) radius(pill) radius(xl) radius(xl);
+  box-shadow:
+    0 0 0 space(2) color(paper),
+    shadow(lg);
+  transform: rotate(-7deg);
+  @include animate(float loop(float) ease-in-out infinite);
+}
+
+.badge {
+  position: absolute;
+  inset-block-start: 4%;
+  inset-inline-start: 0;
+
+  @include bp(sm) {
+    inset-inline-start: 6%;
+  }
+}
+
+.ticket {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-end: 4%;
+  display: flex;
+  flex-direction: column;
+  gap: space(0.5);
+  padding: space(3) space(4) space(3.5);
+  border-radius: radius(xl);
+  background: color(paper);
+  box-shadow: shadow(lg);
+  transform: rotate(3deg);
+  @include transition(transform dur(calm) ease());
+
+  @include on-hover {
+    transform: rotate(0) translateY(space(-1));
+  }
+
+  @include bp(sm) {
+    inset-inline-end: -2%;
+    padding: space(4) space(5.5) space(4.5);
+  }
+}
+
+.ticket .ticketLabel {
+  font-size: rem(10);
+}
+
+.ticketName {
+  font-family: font(display);
+  font-size: rem(24);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+
+  @include bp(sm) {
+    font-size: rem(30.4);
+  }
+}
+
+.ticketPrice {
+  color: color(pink-deep);
+  font-weight: 700;
+}
+
+.star {
+  position: absolute;
+  pointer-events: none;
+}
+
+.starA {
+  inset-block-start: 12%;
+  inset-inline-end: 6%;
+  width: rem(46);
+  color: color(citrus);
+  opacity: 0.9;
+  @include animate(spin loop(star-slow) linear infinite);
+
+  @include bp(lg) {
+    inset-block-start: 22%;
+    inset-inline: 48% auto;
+    width: rem(70);
+  }
+}
+
+.starB {
+  inset-block-end: 14%;
+  inset-inline-start: 4%;
+  width: rem(34);
+  color: color(leaf);
+  @include animate(spin loop(star-fast) linear infinite);
+}

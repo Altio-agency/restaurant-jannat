@@ -1,0 +1,73 @@
+@use "abstracts" as *;
+
+@include keyframes-spin;
+
+.reserve {
+  overflow: hidden;
+  color: color(white);
+  background: radial-gradient(ellipse 60% 70% at 0% 0%, alpha(sun, 35%), transparent 60%), linear-gradient(135deg, color(pink), color(pink-deep));
+}
+
+.star {
+  position: absolute;
+  inset-block-start: space(-35);
+  inset-inline-end: space(-35);
+  width: rem(520);
+  color: color(white);
+  opacity: 0.08;
+  @include animate(spin loop(huge-star) linear infinite);
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: fluid(reserve-gap);
+
+  @include bp(lg) {
+    grid-template-columns: 1fr minmax(0, rem(480));
+  }
+}
+
+.text {
+  max-width: rem(480);
+  margin-bottom: space(7.5);
+  color: alpha(white, 85%);
+  font-size: rem(17.6);
+}
+
+.contacts {
+  display: grid;
+  gap: space(3);
+  max-width: rem(420);
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  padding: space(4) space(5.5);
+  border: bw(hairline) solid alpha(white, 28%);
+  border-radius: radius(lg);
+  background: alpha(white, 10%);
+  font-family: font(display);
+  font-size: rem(23.2);
+  @include transition(transform dur(base) ease());
+
+  @include on-hover {
+    background: alpha(white, 20%);
+    transform: translateX(space(1.5));
+  }
+}
+
+.contactLabel {
+  font-family: font(sans);
+  @include eyebrow(12);
+  opacity: 0.75;
+}
+
+.contactValue {
+  display: inline-flex;
+  align-items: center;
+  gap: space(2.5);
+}

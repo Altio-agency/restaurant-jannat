@@ -1,0 +1,150 @@
+@use "abstracts" as *;
+
+@keyframes sheetIn {
+  from {
+    opacity: 0;
+    transform: translateY(space(10)) scale(0.97);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+// Bottom sheet on phones, centred card from tablets up.
+.sheet {
+  width: 100%;
+  max-width: none;
+  max-height: calc(100dvh - #{space(8)});
+  margin: auto 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: color(ink);
+  overflow: visible;
+
+  &[open] {
+    @include animate(sheetIn dur(calm) ease());
+  }
+
+  &::backdrop {
+    background: alpha(ink, 60%);
+    @include frosted(space(1.5), 1);
+    @include animate(fadeIn dur(base));
+  }
+
+  @include bp(sm) {
+    width: min(#{rem(460)}, calc(100% - #{space(8)}));
+    margin: auto;
+  }
+}
+
+.card {
+  overflow: hidden;
+  border-radius: radius(2xl) radius(2xl) 0 0;
+  background: color(paper);
+  box-shadow: shadow(sheet);
+
+  @include bp(sm) {
+    border-radius: radius(3xl);
+  }
+}
+
+.photo {
+  position: relative;
+  aspect-ratio: 1 / 0.86;
+  background: color-mix(in srgb, var(--tone) 30%, #{color(paper)});
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.close {
+  position: absolute;
+  inset-block-start: space(3.5);
+  inset-inline-end: space(3.5);
+  display: grid;
+  place-items: center;
+  width: space(11);
+  height: space(11);
+  border: 0;
+  border-radius: radius(round);
+  background: alpha(paper, 92%);
+  font-size: rem(26);
+  line-height: 1;
+  box-shadow: shadow(md);
+}
+
+.category {
+  position: absolute;
+  inset-inline-start: space(4);
+  inset-block-end: space(4);
+  padding: space(1.5) space(3.5);
+  border-radius: radius(pill);
+  background: var(--tone);
+  color: color(ink);
+  font-size: rem(13);
+  font-weight: 750;
+}
+
+.body {
+  padding: space(5.5) space(6.5) space(6.5);
+}
+
+.number {
+  color: color(muted);
+  @include eyebrow(12);
+}
+
+.title {
+  margin: space(1) 0 space(2);
+  font-family: font(display);
+  font-size: fluid(title-sheet);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.line {
+  margin: 0 0 space(1);
+  color: color(muted);
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(4);
+  margin-top: space(5);
+  padding-top: space(4.5);
+  border-top: bw(hairline) solid alpha(ink, 12%);
+}
+
+.price {
+  font-family: font(display);
+  font-size: rem(38.4);
+  font-weight: 600;
+  line-height: 1;
+  color: color(pink-deep);
+}
+
+.soldOut {
+  padding: space(2.5) space(4);
+  border-radius: radius(pill);
+  background: color(cream-2);
+  color: color(muted);
+  font-weight: 700;
+}
+
+.priceUnit {
+  margin-inline-start: space(0.75);
+  font-family: font(sans);
+  font-size: rem(14);
+  color: color(muted);
+}

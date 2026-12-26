@@ -1,0 +1,39 @@
+@use "abstracts" as *;
+
+@include keyframes-pulse;
+
+.button {
+  position: fixed;
+  z-index: z(float);
+  inset-inline-end: space(4);
+  inset-block-end: space(4);
+  display: grid;
+  place-items: center;
+  width: space(13);
+  height: space(13);
+  border-radius: radius(round);
+  background: color(whatsapp);
+  color: color(white);
+  box-shadow: shadow(whatsapp-float);
+  @include transition(transform dur(base) ease());
+
+  // Soft pulse behind the icon.
+  &::before {
+    @include cover-layer(behind);
+    border-radius: radius(round);
+    background: color(whatsapp);
+    opacity: 0.5;
+    @include animate(pulse loop(pulse-slow) ease-out infinite);
+  }
+
+  @include on-hover {
+    transform: translateY(space(-0.75)) scale(1.06);
+  }
+
+  @include bp(md) {
+    inset-inline-end: space(5.5);
+    inset-block-end: space(5.5);
+    width: space(14.5);
+    height: space(14.5);
+  }
+}

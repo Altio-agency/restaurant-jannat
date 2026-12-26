@@ -1,0 +1,105 @@
+@use "abstracts" as *;
+
+.journey {
+  overflow: hidden;
+  color: color(cream);
+  background:
+    radial-gradient(ellipse 50% 60% at 100% 0%, alpha(pink, 35%), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 0% 100%, alpha(citrus, 18%), transparent 70%), color(plum);
+}
+
+// Vertical timeline on phones, horizontal from tablets up.
+.track {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: space(10);
+  margin: 0;
+  padding: 0;
+  padding-inline-start: space(7.5);
+  list-style: none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: space(1.75);
+    width: bw(thick);
+    background: linear-gradient(180deg, color(sun), color(pink));
+  }
+
+  @include bp(sm) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: space(14) space(8);
+    padding-inline-start: 0;
+
+    &::before {
+      inset-block: 0 auto;
+      inset-inline: 0;
+      width: auto;
+      height: bw(thick);
+      background: linear-gradient(90deg, color(sun), color(pink) 50%, color(plum-2));
+    }
+  }
+
+  @include bp(lg) {
+    grid-template-columns: repeat(4, 1fr);
+    gap: space(8);
+  }
+}
+
+.step {
+  position: relative;
+
+  // The dot on the line.
+  &::before {
+    content: "";
+    position: absolute;
+    inset-block-start: space(2.5);
+    inset-inline-start: space(-7.5);
+    width: space(4);
+    height: space(4);
+    border-radius: radius(round);
+    background: color(plum);
+    border: bw(ring) solid color(sun);
+  }
+
+  &:nth-child(n + 3)::before {
+    border-color: color(pink);
+  }
+
+  @include bp(sm) {
+    padding-top: space(10.5);
+
+    &::before {
+      inset-block-start: space(-1.75);
+      inset-inline-start: 0;
+    }
+  }
+}
+
+.time {
+  display: block;
+  margin-bottom: space(2);
+  font-family: font(display);
+  font-size: fluid(time);
+  font-style: italic;
+  line-height: 1;
+  color: color(sun);
+  letter-spacing: -0.03em;
+
+  .step:nth-child(n + 3) & {
+    color: color(pink-soft);
+  }
+}
+
+.title {
+  margin-bottom: space(2.5);
+  font-size: rem(20.8);
+  font-weight: 700;
+}
+
+.text {
+  margin-bottom: space(5);
+  color: alpha(cream, 72%);
+}

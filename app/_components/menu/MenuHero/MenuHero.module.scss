@@ -1,0 +1,48 @@
+@use "abstracts" as *;
+
+@include keyframes-spin;
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: fluid(menu-hero-top) 0 fluid(menu-hero-bottom);
+  color: color(cream);
+  background:
+    radial-gradient(ellipse 50% 70% at 90% 10%, alpha(pink, 45%), transparent 70%),
+    radial-gradient(ellipse 40% 60% at 0% 100%, alpha(citrus, 22%), transparent 70%), color(plum);
+}
+
+.title {
+  @include display(display-menu);
+  margin-bottom: space(6.5);
+}
+
+.star {
+  position: absolute;
+  inset-inline-end: space(-22.5);
+  inset-block-end: space(-37.5);
+  width: min(#{rem(520)}, 70vw);
+  color: color(pink);
+  opacity: 0.3;
+  @include animate(spin loop(big-star) linear infinite);
+}
+
+.meta {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2.5);
+  margin: 0;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: space(2.5);
+  padding: space(2) space(4);
+  border: bw(hairline) solid alpha(cream, 22%);
+  border-radius: radius(pill);
+  background: alpha(cream, 6%);
+  font-size: rem(14);
+  font-weight: 650;
+}

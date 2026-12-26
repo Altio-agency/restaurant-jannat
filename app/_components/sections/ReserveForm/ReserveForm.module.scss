@@ -1,0 +1,122 @@
+@use "abstracts" as *;
+
+.card {
+  display: grid;
+  gap: space(4);
+  padding: fluid(card-pad);
+  border-radius: radius(3xl);
+  background: color(paper);
+  color: color(ink);
+  box-shadow: shadow(card);
+}
+
+.card .kicker {
+  margin-bottom: space(1.5);
+}
+
+.intro {
+  margin: 0;
+  color: color(muted);
+  font-size: rem(15);
+}
+
+.field {
+  display: grid;
+  gap: space(1.5);
+}
+
+.label {
+  font-size: rem(13);
+  font-weight: 700;
+}
+
+.optional {
+  font-style: normal;
+  font-weight: 500;
+  color: color(muted);
+}
+
+.input {
+  width: 100%;
+  min-height: space(13);
+  padding: 0 space(4);
+  border: bw(thin) solid alpha(ink, 12%);
+  border-radius: radius(md);
+  background: color(white);
+  // 16px minimum so iPhones don't zoom into the field.
+  font-size: rem(16);
+  outline: none;
+
+  &:focus {
+    border-color: color(pink);
+    box-shadow: 0 0 0 space(1) alpha(pink, 14%);
+  }
+}
+
+.textarea {
+  padding: space(3.5) space(4);
+  resize: vertical;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: space(3.5);
+
+  @include bp(sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: space(2);
+  padding: space(1.25);
+  border: bw(thin) solid alpha(ink, 12%);
+  border-radius: radius(lg);
+  background: color(white);
+}
+
+.step {
+  width: space(11);
+  height: space(11);
+  border: 0;
+  border-radius: radius(sm);
+  background: color(cream-2);
+  font-size: rem(22);
+  font-weight: 600;
+
+  @include on-hover {
+    &:not(:disabled) {
+      background: color(pink-soft);
+    }
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.count {
+  flex: 1;
+  text-align: center;
+  font-family: font(display);
+  font-size: rem(22.4);
+  font-weight: 600;
+}
+
+.countUnit {
+  font-family: font(sans);
+  font-size: rem(13);
+  font-weight: 600;
+  color: color(muted);
+}
+
+.foot {
+  margin: 0;
+  color: color(muted);
+  font-size: rem(13);
+  text-align: center;
+}

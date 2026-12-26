@@ -1,0 +1,2396 @@
+[
+  {
+    "id": "les-jus",
+    "name": "Les Jus",
+    "tone": "sky",
+    "image": "/images/photos/juices.webp",
+    "sections": [
+      {
+        "id": "les-jus-classiques",
+        "name": "Les jus classiques",
+        "items": [
+          {
+            "id": "100",
+            "number": "100",
+            "name": "Jus d'orange",
+            "price": 15,
+            "lines": ["+5dh à emporter"],
+            "image": "/images/dishes/orange.webp"
+          },
+          {
+            "id": "101",
+            "number": "101",
+            "name": "Jus de citron",
+            "price": 15,
+            "lines": ["+5dh à emporter"],
+            "image": "/images/dishes/lemon.webp"
+          },
+          {
+            "id": "102",
+            "number": "102",
+            "name": "Jus de banane",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/banana.webp"
+          },
+          {
+            "id": "103",
+            "number": "103",
+            "name": "Jus de papaye",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/fruits.webp"
+          },
+          {
+            "id": "104",
+            "number": "104",
+            "name": "Jus de pomme",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/apple.webp"
+          },
+          {
+            "id": "105",
+            "number": "105",
+            "name": "Jus de carotte",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/carrot.webp"
+          },
+          {
+            "id": "106",
+            "number": "106",
+            "name": "Jus de betterave",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/berry-smoothie.webp"
+          },
+          {
+            "id": "107",
+            "number": "107",
+            "name": "Jus frais",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/juice-glass.webp"
+          },
+          {
+            "id": "108",
+            "number": "108",
+            "name": "Jus de pêche",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/peach.webp"
+          },
+          {
+            "id": "109",
+            "number": "109",
+            "name": "Jus de chahdia (melon)",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/fruits.webp"
+          },
+          {
+            "id": "110",
+            "number": "110",
+            "name": "Jus panaché",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/smoothies.webp"
+          },
+          {
+            "id": "111",
+            "number": "111",
+            "name": "Jus d'avocat",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/avocado-splash.webp"
+          },
+          {
+            "id": "112",
+            "number": "112",
+            "name": "Jus d'avocat royal",
+            "price": 22,
+            "lines": [],
+            "image": "/images/dishes/avocado.webp"
+          },
+          {
+            "id": "113",
+            "number": "113",
+            "name": "Jus de mangue",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/mango-juice.webp"
+          },
+          {
+            "id": "114",
+            "number": "114",
+            "name": "Jus d'ananas",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/pineapple.webp"
+          },
+          {
+            "id": "115",
+            "number": "115",
+            "name": "Jus de kaki",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/mandarin.webp"
+          },
+          {
+            "id": "116",
+            "number": "116",
+            "name": "Jus spécial",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/berry-splash.webp"
+          },
+          {
+            "id": "117",
+            "number": "117",
+            "name": "Jus de framboise",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/raspberry-smoothie.webp"
+          },
+          {
+            "id": "118",
+            "number": "118",
+            "name": "Jus d'avocat aux fruits secs",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/almonds.webp"
+          },
+          {
+            "id": "119",
+            "number": "119",
+            "name": "Jus de passion",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/orange-passion.webp"
+          },
+          {
+            "id": "120",
+            "number": "120",
+            "name": "Jus de fruits rouges",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/berry-smoothie.webp"
+          },
+          {
+            "id": "121",
+            "number": "121",
+            "name": "Jus de fruit du dragon",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/dragon.webp"
+          },
+          {
+            "id": "122",
+            "number": "122",
+            "name": "Jus de chérimoya",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/white-shake.webp"
+          },
+          {
+            "id": "123",
+            "number": "123",
+            "name": "Jus de cerise",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/cherry.webp"
+          }
+        ]
+      },
+      {
+        "id": "compositions-au-lait-danone",
+        "name": "Compositions au lait / Danone",
+        "items": [
+          {
+            "id": "124",
+            "number": "124",
+            "name": "Mangue au lait et Danone",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/mango-smoothie.webp"
+          },
+          {
+            "id": "125",
+            "number": "125",
+            "name": "Fraise au lait et Danone",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/strawberry-milk.webp"
+          },
+          {
+            "id": "126",
+            "number": "126",
+            "name": "Avocat au lait et Oreo",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/oreo-shake.webp"
+          },
+          {
+            "id": "127",
+            "number": "127",
+            "name": "Banane, kiwi, citron",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/green-juice.webp"
+          },
+          {
+            "id": "128",
+            "number": "128",
+            "name": "Ananas, kiwi, citron",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/green-juice.webp"
+          },
+          {
+            "id": "129",
+            "number": "129",
+            "name": "Melon, ananas, citron",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/pineapples.webp"
+          },
+          {
+            "id": "130",
+            "number": "130",
+            "name": "Pastèque, framboise, citron",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/pink-smoothie.webp"
+          },
+          {
+            "id": "131",
+            "number": "131",
+            "name": "Jus dragon au lait et Danone",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/pink-smoothie.webp"
+          },
+          {
+            "id": "132",
+            "number": "132",
+            "name": "Cherimoya au lait et Danone",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/white-shake.webp"
+          },
+          {
+            "id": "133",
+            "number": "133",
+            "name": "Passion au lait et Danone",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/mango-smoothie.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-jus-speciaux",
+        "name": "Les jus spéciaux",
+        "items": [
+          {
+            "id": "134",
+            "number": "134",
+            "name": "Fruits rouges au lait et Danone",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/berry-splash.webp"
+          },
+          {
+            "id": "135",
+            "number": "135",
+            "name": "Fruits rouges et raisins",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/berry-smoothie.webp"
+          },
+          {
+            "id": "136",
+            "number": "136",
+            "name": "Cherimoya fruits secs",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/white-shake.webp"
+          },
+          {
+            "id": "137",
+            "number": "137",
+            "name": "Cherimoya et arandanos",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/white-shake.webp"
+          },
+          {
+            "id": "138",
+            "number": "138",
+            "name": "Cherimoya et acajou",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/white-shake.webp"
+          },
+          {
+            "id": "139",
+            "number": "139",
+            "name": "Kaki et acajou",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/mandarin.webp"
+          },
+          {
+            "id": "140",
+            "number": "140",
+            "name": "Jus rosé",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/pink-smoothie.webp"
+          },
+          {
+            "id": "141",
+            "number": "141",
+            "name": "Cherimoya, dragon, Danone",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/pink-smoothie.webp"
+          },
+          {
+            "id": "142",
+            "number": "142",
+            "name": "Dragon, eau, raisin",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/dragon.webp"
+          },
+          {
+            "id": "143",
+            "number": "143",
+            "name": "Passion, poire ou raisin",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/orange-passion.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-jus-presses",
+        "name": "Les jus pressés",
+        "items": [
+          {
+            "id": "144",
+            "number": "144",
+            "name": "Carotte",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/carrot.webp"
+          },
+          {
+            "id": "145",
+            "number": "145",
+            "name": "Pomme",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/apple.webp"
+          },
+          {
+            "id": "146",
+            "number": "146",
+            "name": "Concombre",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/green-juice.webp"
+          },
+          {
+            "id": "147",
+            "number": "147",
+            "name": "Betterave",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/berry-smoothie.webp"
+          },
+          {
+            "id": "148",
+            "number": "148",
+            "name": "Poire",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/pear.webp"
+          },
+          {
+            "id": "149",
+            "number": "149",
+            "name": "Pastèque",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/watermelon.webp"
+          },
+          {
+            "id": "150",
+            "number": "150",
+            "name": "Raisin",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/grapes.webp"
+          },
+          {
+            "id": "151",
+            "number": "151",
+            "name": "Melon",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/fruits.webp"
+          },
+          {
+            "id": "152",
+            "number": "152",
+            "name": "Jus vert",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/green-juice.webp"
+          },
+          {
+            "id": "153",
+            "number": "153",
+            "name": "Grenade",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/pomegranate.webp"
+          },
+          {
+            "id": "154",
+            "number": "154",
+            "name": "Pomme verte (régime)",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/green-juice.webp"
+          },
+          {
+            "id": "155",
+            "number": "155",
+            "name": "Mix 2 fruits",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/smoothies.webp"
+          },
+          {
+            "id": "156",
+            "number": "156",
+            "name": "Mix 3 fruits",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/smoothies.webp"
+          },
+          {
+            "id": "157",
+            "number": "157",
+            "name": "Ananas",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/pineapple.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-jus-1-litre",
+        "name": "Les Jus - 1 Litre",
+        "items": [
+          {
+            "id": "158",
+            "number": "158",
+            "name": "Jus d'orange",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/orange.webp"
+          },
+          {
+            "id": "159",
+            "number": "159",
+            "name": "Jus citron",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/lemon.webp"
+          },
+          {
+            "id": "160",
+            "number": "160",
+            "name": "Jus frais",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/juice-glass.webp"
+          },
+          {
+            "id": "161",
+            "number": "161",
+            "name": "Jus panaché",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/smoothies.webp"
+          },
+          {
+            "id": "162",
+            "number": "162",
+            "name": "Jus avocat",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/avocado-splash.webp"
+          },
+          {
+            "id": "163",
+            "number": "163",
+            "name": "Jus pêche",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/peach.webp"
+          },
+          {
+            "id": "164",
+            "number": "164",
+            "name": "Jus spécial",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/berry-splash.webp"
+          },
+          {
+            "id": "165",
+            "number": "165",
+            "name": "Jus mangue",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/mango-juice.webp"
+          },
+          {
+            "id": "166",
+            "number": "166",
+            "name": "Jus ananas",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/pineapple.webp"
+          },
+          {
+            "id": "167",
+            "number": "167",
+            "name": "Jus fruits rouges",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/berry-smoothie.webp"
+          },
+          {
+            "id": "168",
+            "number": "168",
+            "name": "Jus passion",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/orange-passion.webp"
+          },
+          {
+            "id": "169",
+            "number": "169",
+            "name": "Jus dragon",
+            "price": 65,
+            "lines": [],
+            "image": "/images/dishes/dragon.webp"
+          },
+          {
+            "id": "170",
+            "number": "170",
+            "name": "Pastèque framboise",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/pink-smoothie.webp"
+          },
+          {
+            "id": "171",
+            "number": "171",
+            "name": "Cherimoya",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/white-shake.webp"
+          },
+          {
+            "id": "172",
+            "number": "172",
+            "name": "Jus cherimoya & dragon",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/pink-smoothie.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "za3za3",
+    "name": "Za3za3",
+    "tone": "peach",
+    "image": "/images/photos/za3za3.webp",
+    "sections": [
+      {
+        "id": "za3za3",
+        "name": null,
+        "items": [
+          {
+            "id": "200",
+            "number": "200",
+            "name": "Za3za3 panaché",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/smoothies.webp"
+          },
+          {
+            "id": "201",
+            "number": "201",
+            "name": "Za3za3 avocat",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/avocado-splash.webp"
+          },
+          {
+            "id": "202",
+            "number": "202",
+            "name": "Za3za3 spécial",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/berry-splash.webp"
+          },
+          {
+            "id": "203",
+            "number": "203",
+            "name": "Za3za3 Espace Jannat",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/mango-juice.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boissons",
+    "name": "Boissons",
+    "tone": "olive",
+    "image": "/images/photos/coffee.webp",
+    "sections": [
+      {
+        "id": "boissons-chaudes",
+        "name": "Boissons chaudes",
+        "items": [
+          {
+            "id": "300",
+            "number": "300",
+            "name": "Lait chaud",
+            "price": 12,
+            "lines": [],
+            "image": "/images/dishes/milk.webp"
+          },
+          {
+            "id": "301",
+            "number": "301",
+            "name": "Cola Cao",
+            "price": 13,
+            "lines": [],
+            "image": "/images/dishes/cocoa.webp"
+          },
+          {
+            "id": "302",
+            "number": "302",
+            "name": "Nescafé",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/coffee-cheers.webp"
+          },
+          {
+            "id": "303",
+            "number": "303",
+            "name": "Thé vert",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/tea.webp"
+          },
+          {
+            "id": "304",
+            "number": "304",
+            "name": "Thé noir",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/tea.webp"
+          },
+          {
+            "id": "305",
+            "number": "305",
+            "name": "Café noir",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/black-coffee.webp"
+          },
+          {
+            "id": "306",
+            "number": "306",
+            "name": "Café au lait",
+            "price": 16,
+            "lines": [],
+            "image": "/images/dishes/coffees.webp"
+          },
+          {
+            "id": "307",
+            "number": "307",
+            "name": "Nespresso",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/espresso.webp"
+          },
+          {
+            "id": "308",
+            "number": "308",
+            "name": "Cappuccino",
+            "price": 22,
+            "lines": [],
+            "image": "/images/dishes/latte.webp"
+          },
+          {
+            "id": "309",
+            "number": "309",
+            "name": "Double expresso",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/espresso.webp"
+          }
+        ]
+      },
+      {
+        "id": "boissons-froides",
+        "name": "Boissons froides",
+        "items": [
+          {
+            "id": "310",
+            "number": "310",
+            "name": "Eau (petite)",
+            "price": 5,
+            "lines": [],
+            "image": "/images/dishes/water.webp"
+          },
+          {
+            "id": "311",
+            "number": "311",
+            "name": "Eau (moyenne)",
+            "price": 8,
+            "lines": [],
+            "image": "/images/dishes/water.webp"
+          },
+          {
+            "id": "312",
+            "number": "312",
+            "name": "Eau (grande)",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/water.webp"
+          },
+          {
+            "id": "313",
+            "number": "313",
+            "name": "Bio",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/juice-glass.webp"
+          },
+          {
+            "id": "314",
+            "number": "314",
+            "name": "Simon",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/juice-glass.webp"
+          },
+          {
+            "id": "315",
+            "number": "315",
+            "name": "Disfruta",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/orange-passion.webp"
+          },
+          {
+            "id": "316",
+            "number": "316",
+            "name": "Boisson gazeuse",
+            "price": 12,
+            "lines": [],
+            "image": "/images/dishes/soda.webp"
+          },
+          {
+            "id": "317",
+            "number": "317",
+            "name": "Oulmès",
+            "price": 13,
+            "lines": [],
+            "image": "/images/dishes/water.webp"
+          },
+          {
+            "id": "318",
+            "number": "318",
+            "name": "Rostoy",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/orange-passion.webp"
+          },
+          {
+            "id": "319",
+            "number": "319",
+            "name": "Energy drink",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/soda.webp"
+          },
+          {
+            "id": "320",
+            "number": "320",
+            "name": "San Miguel",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/soda.webp"
+          },
+          {
+            "id": "321",
+            "number": "321",
+            "name": "Oasis",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/mango-juice.webp"
+          },
+          {
+            "id": "322",
+            "number": "322",
+            "name": "Red Bull",
+            "price": 28,
+            "lines": [],
+            "image": "/images/dishes/soda.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crepes-et-pancakes",
+    "name": "Crêpes & Pancakes",
+    "tone": "mint",
+    "image": "/images/photos/crepes.webp",
+    "sections": [
+      {
+        "id": "pancakes",
+        "name": "Pancakes",
+        "items": [
+          {
+            "id": "400",
+            "number": "400",
+            "name": "Pancakes nature",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/pancake-berries.webp"
+          },
+          {
+            "id": "401",
+            "number": "401",
+            "name": "Pancakes Confiture / Miel",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "402",
+            "number": "402",
+            "name": "Pancakes Nutella",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/french-toast.webp"
+          },
+          {
+            "id": "403",
+            "number": "403",
+            "name": "Pancakes Amlou",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "404",
+            "number": "404",
+            "name": "Pancakes Espace Jannat",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/pancake-blueberry.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-crepes-sucrees",
+        "name": "Les crêpes sucrées",
+        "items": [
+          {
+            "id": "405",
+            "number": "405",
+            "name": "Crêpe nature",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "406",
+            "number": "406",
+            "name": "Crêpe miel",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "407",
+            "number": "407",
+            "name": "Crêpe Nutella",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "408",
+            "number": "408",
+            "name": "Crêpe Amlou",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "409",
+            "number": "409",
+            "name": "Crêpe Nutella banane",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "410",
+            "number": "410",
+            "name": "Crêpe Kinder Bueno",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "411",
+            "number": "411",
+            "name": "Crêpe pistaches",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          },
+          {
+            "id": "412",
+            "number": "412",
+            "name": "Crêpe Espace Jannat",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/crepes.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-crepes-salees",
+        "name": "Les crêpes salées",
+        "items": [
+          {
+            "id": "413",
+            "number": "413",
+            "name": "Crêpe fromage",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/wrap.webp"
+          },
+          {
+            "id": "414",
+            "number": "414",
+            "name": "Crêpe dinde et fromage",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/wraps.webp"
+          },
+          {
+            "id": "415",
+            "number": "415",
+            "name": "Crêpe poulet fromage",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/wraps.webp"
+          },
+          {
+            "id": "416",
+            "number": "416",
+            "name": "Crêpe viande hachée",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/wrap.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "petit-dejeuner",
+    "name": "Petit Déjeuner",
+    "tone": "sage",
+    "image": "/images/photos/breakfast.webp",
+    "sections": [
+      {
+        "id": "formules",
+        "name": "Formules",
+        "items": [
+          {
+            "id": "500",
+            "number": "500",
+            "name": "Marocain",
+            "price": 45,
+            "lines": ["Pain, Harcha, Rghayef, Baghrir, Amlou, Miel, Jben beldi, Beurre, La vache qui rit, Olives, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/bread-basket.webp"
+          },
+          {
+            "id": "501",
+            "number": "501",
+            "name": "Hollandais",
+            "price": 50,
+            "lines": ["Toast, Œuf, Dinde, Fromage, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/toast.webp"
+          },
+          {
+            "id": "502",
+            "number": "502",
+            "name": "Français",
+            "price": 50,
+            "lines": ["Panier de viennoiseries, Beurre, Miel, Nutella, Confiture, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/croissant.webp"
+          },
+          {
+            "id": "503",
+            "number": "503",
+            "name": "Tanger-Roi",
+            "price": 50,
+            "lines": ["Œufs, Mortadelle Chef, Fromage rouge, La Vache qui rit, Jben beldi, Olives, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "504",
+            "number": "504",
+            "name": "Espagnol",
+            "price": 50,
+            "lines": ["Pain spécial grillé, Olives, Purée de tomate, Tapenade, Fromage Manchego, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/tostadas.webp"
+          },
+          {
+            "id": "505",
+            "number": "505",
+            "name": "Fassi",
+            "price": 50,
+            "lines": ["Khlie avec 2 œufs, Olives, Fromage beldi, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "506",
+            "number": "506",
+            "name": "Mexicain",
+            "price": 55,
+            "lines": ["Toast spécial, Purée d'avocat, Thon, Œuf, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/nachos.webp"
+          },
+          {
+            "id": "507",
+            "number": "507",
+            "name": "Amsterdam",
+            "price": 55,
+            "lines": ["Toast, Avocat, Fromage, Œuf, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/egg-avocado.webp"
+          },
+          {
+            "id": "508",
+            "number": "508",
+            "name": "Anglais",
+            "price": 60,
+            "lines": ["Haricots rouges, Sauce tomate, Œuf, Merguez, Poivron, Tomate grillée, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/egg-toast.webp"
+          },
+          {
+            "id": "509",
+            "number": "509",
+            "name": "Sportif",
+            "price": 65,
+            "lines": ["Pancakes, Blancs d'œuf, Yaourt nature, Banane, Flocons d'avoine"],
+            "image": "/images/dishes/brunch-plate.webp"
+          },
+          {
+            "id": "510",
+            "number": "510",
+            "name": "Catalan",
+            "price": 65,
+            "lines": ["Pain toast grillé, Purée de tomate, Fromage Manchego, Thon, Tapenade, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/tostadas.webp"
+          },
+          {
+            "id": "511",
+            "number": "511",
+            "name": "Soussi",
+            "price": 75,
+            "lines": ["Pain spécial, Harcha à l'orge, Huile d'argan, Miel pur, Amlou aux amandes, Beurre beldi, Dchicha, Boissons chaudes, Eau, Jus"],
+            "image": "/images/dishes/almonds.webp"
+          },
+          {
+            "id": "512",
+            "number": "512",
+            "name": "Enfant",
+            "price": 25,
+            "lines": ["Petit pain au Nutella, Lait chaud au chocolat, Nesquik"],
+            "image": "/images/dishes/pancake-blueberry.webp"
+          }
+        ]
+      },
+      {
+        "id": "petit-dejeuner-a-la-carte",
+        "name": "Petit déjeuner à la carte",
+        "items": [
+          {
+            "id": "513",
+            "number": "513",
+            "name": "Pain complet + 1 accomp",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/bread.webp"
+          },
+          {
+            "id": "514",
+            "number": "514",
+            "name": "Pain complet + 2 accomp",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/bread.webp"
+          },
+          {
+            "id": "515",
+            "number": "515",
+            "name": "Pain complet + 3 accomp",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/bread.webp"
+          },
+          {
+            "id": "516",
+            "number": "516",
+            "name": "Pain complet + 4 accomp",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/bread.webp"
+          },
+          {
+            "id": "517",
+            "number": "517",
+            "name": "Pain spécial",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/tostadas.webp"
+          }
+        ]
+      },
+      {
+        "id": "omelette",
+        "name": "Omelette",
+        "items": [
+          {
+            "id": "518",
+            "number": "518",
+            "name": "Omelette nature",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "519",
+            "number": "519",
+            "name": "Omelette fromage",
+            "price": 22,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "520",
+            "number": "520",
+            "name": "Omelette à la dinde et au fromage",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "521",
+            "number": "521",
+            "name": "Omelette au thon",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "522",
+            "number": "522",
+            "name": "Omelette végétarienne",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "523",
+            "number": "523",
+            "name": "Omelette à la charcuterie et au fromage",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          }
+        ]
+      },
+      {
+        "id": "uf-au-plat",
+        "name": "Œuf au plat",
+        "items": [
+          {
+            "id": "524",
+            "number": "524",
+            "name": "1 Œuf",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "525",
+            "number": "525",
+            "name": "2 Œufs",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "526",
+            "number": "526",
+            "name": "1 Œuf spécial",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "527",
+            "number": "527",
+            "name": "1 Œuf avec Khlie",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "528",
+            "number": "528",
+            "name": "2 Œufs spécial",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "529",
+            "number": "529",
+            "name": "2 Œufs avec Khlie",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          }
+        ]
+      },
+      {
+        "id": "rghifa-harcha-baghrir",
+        "name": "Rghifa / Harcha / Baghrir",
+        "items": [
+          {
+            "id": "530",
+            "number": "530",
+            "name": "Petit pain / Croissant",
+            "price": 8,
+            "lines": [],
+            "image": "/images/dishes/croissant.webp"
+          },
+          {
+            "id": "531",
+            "number": "531",
+            "name": "Petit pain avec La vache qui rit",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "532",
+            "number": "532",
+            "name": "Petit pain avec Nutella",
+            "price": 12,
+            "lines": [],
+            "image": "/images/dishes/chocolate.webp"
+          },
+          {
+            "id": "533",
+            "number": "533",
+            "name": "Rghifa / Harcha / Baghrir + 1 accomp",
+            "price": 12,
+            "lines": [],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "534",
+            "number": "534",
+            "name": "Petit pain avec Amlou",
+            "price": 14,
+            "lines": [],
+            "image": "/images/dishes/almonds.webp"
+          },
+          {
+            "id": "535",
+            "number": "535",
+            "name": "Rghifa / Harcha / Baghrir + 2 accomp",
+            "price": 14,
+            "lines": [],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "536",
+            "number": "536",
+            "name": "Rghifa / Harcha / Baghrir + 3 accomp",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "537",
+            "number": "537",
+            "name": "Rghifa spécial",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/toast.webp"
+          },
+          {
+            "id": "538",
+            "number": "538",
+            "name": "Harcha spécial",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/bread.webp"
+          },
+          {
+            "id": "539",
+            "number": "539",
+            "name": "Baghrir à l'amlou",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/almonds.webp"
+          },
+          {
+            "id": "540",
+            "number": "540",
+            "name": "Baghrir à l'amlou spécial",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/almonds.webp"
+          }
+        ]
+      },
+      {
+        "id": "croque",
+        "name": "Croque",
+        "items": [
+          {
+            "id": "541",
+            "number": "541",
+            "name": "Croque nature",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/grilled-sandwich.webp"
+          },
+          {
+            "id": "542",
+            "number": "542",
+            "name": "Croque fromage",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "543",
+            "number": "543",
+            "name": "Croque dinde et fromage",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "544",
+            "number": "544",
+            "name": "Croque charcuterie et fromage",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          }
+        ]
+      },
+      {
+        "id": "extra",
+        "name": "Extra",
+        "items": [
+          {
+            "id": "545",
+            "number": "545",
+            "name": "La vache qui rit",
+            "price": 3,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "546",
+            "number": "546",
+            "name": "Œuf",
+            "price": 5,
+            "lines": [],
+            "image": "/images/dishes/full-breakfast.webp"
+          },
+          {
+            "id": "547",
+            "number": "547",
+            "name": "Beurre",
+            "price": 5,
+            "lines": [],
+            "image": "/images/dishes/butter.webp"
+          },
+          {
+            "id": "548",
+            "number": "548",
+            "name": "Miel",
+            "price": 5,
+            "lines": [],
+            "image": "/images/dishes/pancake-honey.webp"
+          },
+          {
+            "id": "549",
+            "number": "549",
+            "name": "Danone",
+            "price": 5,
+            "lines": [],
+            "image": "/images/dishes/pudding.webp"
+          },
+          {
+            "id": "550",
+            "number": "550",
+            "name": "Gingembre",
+            "price": 5,
+            "lines": [],
+            "image": "/images/dishes/green-juice.webp"
+          },
+          {
+            "id": "551",
+            "number": "551",
+            "name": "Dinde fumée",
+            "price": 7,
+            "lines": [],
+            "image": "/images/dishes/club.webp"
+          },
+          {
+            "id": "552",
+            "number": "552",
+            "name": "Fromage rouge",
+            "price": 7,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "553",
+            "number": "553",
+            "name": "Fromage arabe",
+            "price": 7,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "554",
+            "number": "554",
+            "name": "Philadelphia",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "555",
+            "number": "555",
+            "name": "Nutella",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/chocolate.webp"
+          },
+          {
+            "id": "556",
+            "number": "556",
+            "name": "Mortadelle Chef",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/club.webp"
+          },
+          {
+            "id": "557",
+            "number": "557",
+            "name": "Avocat",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/avocado.webp"
+          },
+          {
+            "id": "558",
+            "number": "558",
+            "name": "Fruits secs",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/almonds.webp"
+          },
+          {
+            "id": "559",
+            "number": "559",
+            "name": "Fromage râpé",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "560",
+            "number": "560",
+            "name": "Frites",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/fries.webp"
+          },
+          {
+            "id": "561",
+            "number": "561",
+            "name": "Amlou",
+            "price": 12,
+            "lines": [],
+            "image": "/images/dishes/almonds.webp"
+          },
+          {
+            "id": "562",
+            "number": "562",
+            "name": "Thon",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/fish.webp"
+          },
+          {
+            "id": "563",
+            "number": "563",
+            "name": "Fromage Manchego",
+            "price": 20,
+            "lines": [],
+            "image": "/images/dishes/cheese.webp"
+          },
+          {
+            "id": "564",
+            "number": "564",
+            "name": "Huile d'argan",
+            "price": 25,
+            "lines": [],
+            "image": "/images/dishes/oil.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fast-food-et-plats",
+    "name": "Fast Food & Plats",
+    "tone": "blush",
+    "image": "/images/photos/pizza.webp",
+    "sections": [
+      {
+        "id": "pizza",
+        "name": "Pizza",
+        "items": [
+          {
+            "id": "600",
+            "number": "600",
+            "name": "Pizza margherita",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/pizza-margherita.webp"
+          },
+          {
+            "id": "601",
+            "number": "601",
+            "name": "Pizza poulet",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/pizza-party.webp"
+          },
+          {
+            "id": "602",
+            "number": "602",
+            "name": "Pizza thon",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/pizza-pepperoni.webp"
+          },
+          {
+            "id": "603",
+            "number": "603",
+            "name": "Pizza végétarienne",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/pizza-greens.webp"
+          },
+          {
+            "id": "604",
+            "number": "604",
+            "name": "Pizza viande hachée",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/pizza-pepperoni.webp"
+          },
+          {
+            "id": "605",
+            "number": "605",
+            "name": "Pizza quatre fromages",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/pizza-pan.webp"
+          },
+          {
+            "id": "606",
+            "number": "606",
+            "name": "Pizza quatre saisons",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/pizza-pepperoni.webp"
+          },
+          {
+            "id": "607",
+            "number": "607",
+            "name": "Pizza fruits de mer",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/pizza-slices.webp"
+          },
+          {
+            "id": "608",
+            "number": "608",
+            "name": "Pizza au poulet asiatique",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/pizza-party.webp"
+          },
+          {
+            "id": "609",
+            "number": "609",
+            "name": "Pizza demi (poulet / viande hachée)",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/pizza-pepperoni.webp"
+          },
+          {
+            "id": "610",
+            "number": "610",
+            "name": "Pizza à la sauce (Crevette)",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/pizza-slices.webp"
+          },
+          {
+            "id": "611",
+            "number": "611",
+            "name": "Pizza calzone",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/pizza-pepperoni.webp"
+          },
+          {
+            "id": "612",
+            "number": "612",
+            "name": "Pizza royale",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/pizza-pepperoni.webp"
+          },
+          {
+            "id": "613",
+            "number": "613",
+            "name": "Pizza familiale (poulet / viande hachée)",
+            "price": 110,
+            "lines": [],
+            "image": "/images/dishes/pizza-party.webp"
+          },
+          {
+            "id": "614",
+            "number": "614",
+            "name": "Pizza familiale (fruits de mer)",
+            "price": 150,
+            "lines": [],
+            "image": "/images/dishes/pizza-slices.webp"
+          }
+        ]
+      },
+      {
+        "id": "tacos",
+        "name": "Tacos",
+        "items": [
+          {
+            "id": "615",
+            "number": "615",
+            "name": "Tacos poulet",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/tacos.webp"
+          },
+          {
+            "id": "616",
+            "number": "616",
+            "name": "Tacos cordon bleu",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/tacos.webp"
+          },
+          {
+            "id": "617",
+            "number": "617",
+            "name": "Tacos mixte",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/tacos-plate.webp"
+          },
+          {
+            "id": "618",
+            "number": "618",
+            "name": "Tacos viande hachée",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/tacos-beef.webp"
+          },
+          {
+            "id": "619",
+            "number": "619",
+            "name": "Tacos fruits de mer",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/tacos-plate.webp"
+          },
+          {
+            "id": "620",
+            "number": "620",
+            "name": "Supplément Tacos gratiné",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          }
+        ]
+      },
+      {
+        "id": "burger-et-burrito",
+        "name": "Burger & Burrito",
+        "items": [
+          {
+            "id": "621",
+            "number": "621",
+            "name": "Chicken burger",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/burger-fries.webp"
+          },
+          {
+            "id": "622",
+            "number": "622",
+            "name": "Cheeseburger",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/burger-cheese.webp"
+          },
+          {
+            "id": "623",
+            "number": "623",
+            "name": "Egg burger",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/burger-classic.webp"
+          },
+          {
+            "id": "624",
+            "number": "624",
+            "name": "Burrito poulet",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/wrap.webp"
+          },
+          {
+            "id": "625",
+            "number": "625",
+            "name": "Burrito viande hachée",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/wrap.webp"
+          },
+          {
+            "id": "626",
+            "number": "626",
+            "name": "King burger",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/burger-double.webp"
+          }
+        ]
+      },
+      {
+        "id": "panini",
+        "name": "Panini",
+        "items": [
+          {
+            "id": "627",
+            "number": "627",
+            "name": "Panini fromage",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/grilled-sandwich.webp"
+          },
+          {
+            "id": "628",
+            "number": "628",
+            "name": "Panini poulet",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/panini.webp"
+          },
+          {
+            "id": "629",
+            "number": "629",
+            "name": "Panini viande hachée",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/panini.webp"
+          },
+          {
+            "id": "630",
+            "number": "630",
+            "name": "Panini mixte",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/grilled-sandwich.webp"
+          }
+        ]
+      },
+      {
+        "id": "club-sandwich",
+        "name": "Club Sandwich",
+        "items": [
+          {
+            "id": "631",
+            "number": "631",
+            "name": "Thon",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/club.webp"
+          },
+          {
+            "id": "632",
+            "number": "632",
+            "name": "Chicken",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/club-blt.webp"
+          }
+        ]
+      },
+      {
+        "id": "tortilla",
+        "name": "Tortilla",
+        "items": [
+          {
+            "id": "633",
+            "number": "633",
+            "name": "Tortilla nature",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/wraps.webp"
+          },
+          {
+            "id": "634",
+            "number": "634",
+            "name": "Tortilla poulet",
+            "price": 40,
+            "lines": [],
+            "image": "/images/dishes/wraps.webp"
+          },
+          {
+            "id": "635",
+            "number": "635",
+            "name": "Tortilla viande hachée",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/wraps.webp"
+          },
+          {
+            "id": "636",
+            "number": "636",
+            "name": "Tortilla fruits de mer",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/wraps.webp"
+          }
+        ]
+      },
+      {
+        "id": "pasticcio-et-kapsalon",
+        "name": "Pasticcio & Kapsalon",
+        "items": [
+          {
+            "id": "637",
+            "number": "637",
+            "name": "Pasticcio à la dinde fumée",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "638",
+            "number": "638",
+            "name": "Pasticcio au poulet",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "639",
+            "number": "639",
+            "name": "Pasticcio à la viande hachée",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "640",
+            "number": "640",
+            "name": "Kapsalon au poulet",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/loaded-fries.webp"
+          },
+          {
+            "id": "641",
+            "number": "641",
+            "name": "Pasticcio aux fruits de mer",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "642",
+            "number": "642",
+            "name": "Kapsalon à la viande hachée",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/loaded-fries.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-pates-et-lasagne",
+        "name": "Les pâtes & Lasagne",
+        "items": [
+          {
+            "id": "643",
+            "number": "643",
+            "name": "Lasagne au poulet",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "644",
+            "number": "644",
+            "name": "Pini / Tagliatelle / Spaghetti Thon",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/cream-penne.webp"
+          },
+          {
+            "id": "645",
+            "number": "645",
+            "name": "Lasagne à la viande hachée",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/frittata.webp"
+          },
+          {
+            "id": "646",
+            "number": "646",
+            "name": "Pini / Tagliatelle / Spaghetti Poulet",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/cream-penne.webp"
+          },
+          {
+            "id": "647",
+            "number": "647",
+            "name": "Pini / Tagliatelle / Spaghetti Bolognaise",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/penne.webp"
+          },
+          {
+            "id": "648",
+            "number": "648",
+            "name": "Pini / Tagliatelle / Spaghetti à l'Arrabiata",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/penne.webp"
+          },
+          {
+            "id": "649",
+            "number": "649",
+            "name": "Pini / Tagliatelle / Spaghetti Carbonara",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/carbonara.webp"
+          },
+          {
+            "id": "650",
+            "number": "650",
+            "name": "Pini / Tagliatelle / Spaghetti Fruits de mer",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/seafood-pasta.webp"
+          },
+          {
+            "id": "651",
+            "number": "651",
+            "name": "Pini / Tagliatelle / Spaghetti au saumon",
+            "price": 80,
+            "lines": [],
+            "image": "/images/dishes/spaghetti.webp"
+          }
+        ]
+      },
+      {
+        "id": "tajine-et-couscous",
+        "name": "Tajine & Couscous",
+        "items": [
+          {
+            "id": "652",
+            "number": "652",
+            "name": "Couscous poulet (1 personne)",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/tagine.webp"
+          },
+          {
+            "id": "653",
+            "number": "653",
+            "name": "Couscous viande (1 personne)",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/tagine.webp"
+          },
+          {
+            "id": "654",
+            "number": "654",
+            "name": "Tajine Pil Pil",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/tagine.webp"
+          },
+          {
+            "id": "655",
+            "number": "655",
+            "name": "Tajine à la viande hachée",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/tagine.webp"
+          },
+          {
+            "id": "656",
+            "number": "656",
+            "name": "Tajine Rigamonté",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/tagine.webp"
+          }
+        ]
+      },
+      {
+        "id": "les-plats",
+        "name": "Les plats",
+        "items": [
+          {
+            "id": "657",
+            "number": "657",
+            "name": "Brochette de poulet",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/skewers-grill.webp"
+          },
+          {
+            "id": "658",
+            "number": "658",
+            "name": "Brochette de viande hachée",
+            "price": 75,
+            "lines": [],
+            "image": "/images/dishes/skewers.webp"
+          },
+          {
+            "id": "659",
+            "number": "659",
+            "name": "Escalope de poulet",
+            "price": 75,
+            "lines": [],
+            "image": "/images/dishes/cutlet.webp"
+          },
+          {
+            "id": "660",
+            "number": "660",
+            "name": "Émincé de poulet",
+            "price": 75,
+            "lines": [],
+            "image": "/images/dishes/chicken.webp"
+          },
+          {
+            "id": "661",
+            "number": "661",
+            "name": "Brochette mixte grillée",
+            "price": 90,
+            "lines": [],
+            "image": "/images/dishes/skewers.webp"
+          },
+          {
+            "id": "662",
+            "number": "662",
+            "name": "Plat Spada",
+            "price": 100,
+            "lines": [],
+            "image": "/images/dishes/fish.webp"
+          },
+          {
+            "id": "663",
+            "number": "663",
+            "name": "Émincé de bœuf",
+            "price": 100,
+            "lines": [],
+            "image": "/images/dishes/burger.webp"
+          },
+          {
+            "id": "664",
+            "number": "664",
+            "name": "Tournedos de bœuf",
+            "price": 140,
+            "lines": [],
+            "image": "/images/dishes/steak.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "salades-et-soupes",
+    "name": "Salades & Soupes",
+    "tone": "lilac",
+    "image": "/images/photos/salad.webp",
+    "sections": [
+      {
+        "id": "les-salades",
+        "name": "Les salades",
+        "items": [
+          {
+            "id": "700",
+            "number": "700",
+            "name": "Salade marocaine",
+            "price": 30,
+            "lines": [],
+            "image": "/images/dishes/mixed-salad.webp"
+          },
+          {
+            "id": "701",
+            "number": "701",
+            "name": "Salade César",
+            "price": 50,
+            "lines": [],
+            "image": "/images/dishes/caesar.webp"
+          },
+          {
+            "id": "702",
+            "number": "702",
+            "name": "Salade avocat crevettes",
+            "price": 60,
+            "lines": [],
+            "image": "/images/dishes/shrimp-salad.webp"
+          },
+          {
+            "id": "703",
+            "number": "703",
+            "name": "Salade fruits de mer",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/seafood-salad.webp"
+          }
+        ]
+      },
+      {
+        "id": "soupe",
+        "name": "Soupe",
+        "items": [
+          {
+            "id": "704",
+            "number": "704",
+            "name": "Soupe végétarienne",
+            "price": 45,
+            "lines": [],
+            "image": "/images/dishes/tomato-soup.webp"
+          },
+          {
+            "id": "705",
+            "number": "705",
+            "name": "Soupe poisson",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/shrimp-stew.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "desserts",
+    "name": "Desserts",
+    "tone": "straw",
+    "image": "/images/photos/dessert.webp",
+    "sections": [
+      {
+        "id": "desserts",
+        "name": null,
+        "items": [
+          {
+            "id": "800",
+            "number": "800",
+            "name": "Raib",
+            "price": 8,
+            "lines": [],
+            "image": "/images/dishes/pudding.webp"
+          },
+          {
+            "id": "801",
+            "number": "801",
+            "name": "Cake",
+            "price": 8,
+            "lines": [],
+            "image": "/images/dishes/fruit-cake.webp"
+          },
+          {
+            "id": "802",
+            "number": "802",
+            "name": "Flan",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/caramel.webp"
+          },
+          {
+            "id": "803",
+            "number": "803",
+            "name": "Natillas",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/caramel.webp"
+          },
+          {
+            "id": "804",
+            "number": "804",
+            "name": "Mahlabiya",
+            "price": 10,
+            "lines": [],
+            "image": "/images/dishes/pudding.webp"
+          },
+          {
+            "id": "805",
+            "number": "805",
+            "name": "Mille-feuille",
+            "price": 15,
+            "lines": [],
+            "image": "/images/dishes/layer-cake.webp"
+          },
+          {
+            "id": "806",
+            "number": "806",
+            "name": "Tarte Oreo",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/oreo.webp"
+          },
+          {
+            "id": "807",
+            "number": "807",
+            "name": "Tarte citron",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/lemon-tart.webp"
+          },
+          {
+            "id": "808",
+            "number": "808",
+            "name": "Tarte Lotus",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/choc-tart.webp"
+          },
+          {
+            "id": "809",
+            "number": "809",
+            "name": "Tarte framboise",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/berry-tarts.webp"
+          },
+          {
+            "id": "810",
+            "number": "810",
+            "name": "Tiramisu",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/tiramisu.webp"
+          },
+          {
+            "id": "811",
+            "number": "811",
+            "name": "Pâtisserie",
+            "price": 18,
+            "lines": [],
+            "image": "/images/dishes/macarons.webp"
+          },
+          {
+            "id": "812",
+            "number": "812",
+            "name": "Salade de fruits (1 personne)",
+            "price": 35,
+            "lines": [],
+            "image": "/images/dishes/fruit-bowl.webp"
+          },
+          {
+            "id": "813",
+            "number": "813",
+            "name": "Salade de fruits (2 personnes)",
+            "price": 55,
+            "lines": [],
+            "image": "/images/dishes/fruit-salad.webp"
+          },
+          {
+            "id": "814",
+            "number": "814",
+            "name": "Salade de fruits (3 personnes)",
+            "price": 70,
+            "lines": [],
+            "image": "/images/dishes/fruits.webp"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,226 @@
+@use "abstracts" as *;
+
+.nav {
+  position: fixed;
+  z-index: z(nav);
+  inset-block-start: space(3.5);
+  inset-inline: 0;
+  @include transition(transform dur(calm) ease());
+}
+
+// Hidden while scrolling down (class set on <html> by SiteNav).
+:global(.navHidden) .nav:not(.open) {
+  transform: translateY(-140%);
+}
+
+.bar {
+  position: relative;
+  z-index: z(raised);
+  display: flex;
+  align-items: center;
+  gap: space(4.5);
+  width: min(#{$container-max}, calc(100% - #{space(7)}));
+  margin-inline: auto;
+  padding: space(2);
+  padding-inline-start: space(2.5);
+  border: bw(hairline) solid transparent;
+  border-radius: radius(pill);
+}
+
+.dark .bar {
+  color: color(cream);
+}
+
+.scrolled .bar {
+  color: color(ink);
+  background: alpha(paper, 82%);
+  border-color: alpha(white, 60%);
+  box-shadow: shadow(nav);
+  @include frosted;
+}
+
+.open .bar {
+  color: color(cream);
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: space(2.5);
+  margin-inline-end: auto;
+
+  @include on-hover {
+    .brandLogo {
+      transform: rotate(-12deg) scale(1.05);
+    }
+  }
+}
+
+.brandLogo {
+  width: space(11);
+  height: space(11);
+  border-radius: radius(round);
+  @include transition(transform dur(medium) ease());
+}
+
+.brandName {
+  font-family: font(display);
+  font-size: rem(18.4);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+
+  @include bp(sm) {
+    font-size: rem(20.8);
+  }
+}
+
+.brandAccent {
+  font-style: italic;
+  color: color(pink);
+}
+
+.links {
+  display: none;
+  gap: space(1);
+
+  @include bp(lg) {
+    display: flex;
+  }
+}
+
+.link {
+  padding: space(2.5) space(4);
+  border-radius: radius(pill);
+  font-size: rem(15);
+  font-weight: 600;
+
+  @include on-hover {
+    background: alpha(pink, 12%);
+  }
+}
+
+.cta {
+  display: none;
+
+  @include bp(sm) {
+    display: inline-flex;
+  }
+}
+
+.toggle {
+  position: relative;
+  display: block;
+  width: space(12);
+  height: space(12);
+  border: 0;
+  border-radius: radius(round);
+  background: color(ink);
+
+  @include bp(lg) {
+    display: none;
+  }
+}
+
+.dark:not(.scrolled) .toggle,
+.open .toggle {
+  background: color(pink);
+}
+
+.toggleLine {
+  position: absolute;
+  inset-inline: space(3.75);
+  height: bw(thick);
+  border-radius: radius(xs);
+  background: color(white);
+  @include transition(transform dur(smooth) ease());
+
+  &:first-child {
+    inset-block-start: space(4.75);
+  }
+
+  &:last-child {
+    inset-block-start: space(6.75);
+  }
+}
+
+.open .toggleLine:first-child {
+  transform: translateY(space(1)) rotate(45deg);
+}
+
+.open .toggleLine:last-child {
+  transform: translateY(space(-1)) rotate(-45deg);
+}
+
+// Full-screen menu on phones and tablets.
+.mobile {
+  position: fixed;
+  z-index: z(base);
+  inset: space(-3.5) 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: space(7);
+  padding: space(27.5) space(6) space(10);
+  color: color(cream);
+  background: radial-gradient(circle at 85% 10%, alpha(pink, 45%), transparent 50%), color(plum);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(space(-4));
+
+  @include motion-safe {
+    transition:
+      opacity dur(calm) ease(),
+      transform dur(calm) ease(),
+      visibility 0s linear dur(calm);
+  }
+}
+
+.open .mobile {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.mobileLinks {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileLink {
+  display: flex;
+  align-items: baseline;
+  gap: space(3.5);
+  padding: space(2.5) 0;
+  border-bottom: bw(hairline) solid alpha(cream, 12%);
+  font-family: font(display);
+  font-size: fluid(title-nav-mobile);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  opacity: 0;
+  transform: translateY(space(5));
+  @include transition((opacity dur(medium) ease(), transform dur(medium) ease()));
+}
+
+.open .mobileLink {
+  opacity: 1;
+  transform: none;
+}
+
+.mobileIndex {
+  font-family: font(sans);
+  font-size: rem(13);
+  font-weight: 700;
+  color: color(pink);
+}
+
+.mobileNote {
+  margin: 0;
+  color: alpha(cream, 72%);
+  font-size: rem(14);
+}

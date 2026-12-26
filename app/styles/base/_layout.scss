@@ -1,0 +1,49 @@
+@use "abstracts" as *;
+
+// Global layout helpers, used by every page.
+
+.pageShell {
+  overflow-x: clip;
+}
+
+.container {
+  width: min(#{$container-max}, calc(100% - #{space(10)}));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding-block: fluid(section-y);
+}
+
+.srOnly {
+  position: absolute;
+  width: bw(hairline);
+  height: bw(hairline);
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+// Hidden until a keyboard user tabs to it; then it sits above the header.
+.skipLink {
+  position: fixed;
+  z-index: z(skip);
+  inset-block-start: space(3);
+  inset-inline-start: space(3);
+  padding: space(3) space(4.5);
+  border-radius: radius(sm);
+  background: color(ink);
+  color: color(cream);
+  font-weight: 700;
+  transform: translateY(-200%);
+  @include transition(transform dur(fast));
+
+  &:focus {
+    transform: none;
+  }
+}
+
+.navLocked body {
+  overflow: hidden;
+}

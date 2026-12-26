@@ -1,0 +1,39 @@
+@use "sass:map";
+@use "abstracts" as *;
+
+// Shadows are tokens too; they are built here because they use colour tokens.
+$shadows: (
+  "sm": 0 8px 20px -14px alpha(plum, 40%),
+  "md": 0 18px 40px -22px alpha(plum, 40%),
+  "lg": 0 40px 80px -36px alpha(plum, 45%),
+  "nav": 0 14px 40px -20px alpha(plum, 45%),
+  "card": 0 50px 90px -40px alpha(ink, 70%),
+  "sheet": 0 50px 100px -30px alpha(black, 60%),
+  "pink": 0 14px 30px -14px alpha(pink, 80%),
+  "pink-hover": 0 20px 36px -14px alpha(pink, 90%),
+  "ribbon": 0 20px 40px -24px alpha(pink-deep, 90%),
+  "whatsapp": 0 14px 30px -14px alpha(whatsapp-strong, 90%),
+  "whatsapp-float": 0 14px 30px -10px alpha(whatsapp-shadow, 70%),
+);
+
+:root {
+  @each $name, $value in $colors {
+    --color-#{$name}: #{$value};
+  }
+  @each $name, $value in $radii {
+    --radius-#{$name}: #{$value};
+  }
+  @each $name, $value in $shadows {
+    --shadow-#{$name}: #{$value};
+  }
+  @each $name, $value in $font-stacks {
+    --font-#{$name}-stack: #{$value};
+  }
+
+  // Where sticky bars sit: under the floating nav, or at the very top once it hides.
+  --bar-top: #{space(21)};
+}
+
+:root.navHidden {
+  --bar-top: 0px;
+}

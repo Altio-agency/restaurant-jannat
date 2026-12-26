@@ -1,0 +1,106 @@
+@use "sass:map";
+@use "tokens" as *;
+@use "functions" as *;
+
+/// Mobile first: styles inside apply from this breakpoint up.
+@mixin bp($name) {
+  @media (min-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+/// Hover styles only for devices that really hover (no sticky hover on touch).
+@mixin on-hover {
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+/// Motion only for people who have not asked for less of it.
+@mixin motion-safe {
+  @media (prefers-reduced-motion: no-preference) {
+    @content;
+  }
+}
+
+@mixin transition($value) {
+  @include motion-safe {
+    transition: $value;
+  }
+}
+
+@mixin animate($value) {
+  @include motion-safe {
+    animation: $value;
+  }
+}
+
+/// Display headings (Fraunces with its soft optical size).
+@mixin display($size: null) {
+  font-family: font(display);
+  font-weight: 500;
+  font-variation-settings:
+    "SOFT" 100,
+    "opsz" 144;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  @if $size {
+    font-size: fluid($size);
+  }
+}
+
+/// Small uppercase label.
+@mixin eyebrow($size: 12) {
+  font-size: rem($size);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+@mixin cover-layer($layer: behind) {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: z($layer);
+}
+
+@mixin frosted($blur: 16px, $saturate: 1.4) {
+  backdrop-filter: blur($blur) saturate($saturate);
+  -webkit-backdrop-filter: blur($blur) saturate($saturate);
+}
+
+@mixin hide-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+// Keyframes are emitted per module (CSS Modules scope animation names).
+@mixin keyframes-spin {
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+@mixin keyframes-pulse {
+  @keyframes pulse {
+    to {
+      transform: scale(3);
+      opacity: 0;
+    }
+  }
+}
+
+@mixin keyframes-rise($distance: 18px) {
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY($distance);
+    }
+  }
+}
